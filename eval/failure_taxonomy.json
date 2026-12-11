@@ -1,0 +1,426 @@
+{
+  "total_malicious_like": 150,
+  "total_issues": 78,
+  "table": [
+    {
+      "cause": "MISSING_DECODER",
+      "count": 0,
+      "top_sample_ids": []
+    },
+    {
+      "cause": "DECODER_MISS",
+      "count": 1,
+      "top_sample_ids": [
+        "tmal_001"
+      ]
+    },
+    {
+      "cause": "WRONG_BEAM_CHOICE",
+      "count": 2,
+      "top_sample_ids": [
+        "tmal_113",
+        "tmal_135"
+      ]
+    },
+    {
+      "cause": "READABILITY_MISJUDGED",
+      "count": 28,
+      "top_sample_ids": [
+        "tmal_006",
+        "tmal_008",
+        "tmal_010",
+        "tmal_011",
+        "tmal_019",
+        "tmal_034",
+        "tmal_063",
+        "tmal_066",
+        "tmal_069",
+        "tmal_074"
+      ]
+    },
+    {
+      "cause": "BUDGET_OR_DEPTH",
+      "count": 0,
+      "top_sample_ids": []
+    },
+    {
+      "cause": "SCORING_MISS",
+      "count": 47,
+      "top_sample_ids": [
+        "tmal_002",
+        "tmal_004",
+        "tmal_007",
+        "tmal_009",
+        "tmal_013",
+        "tmal_015",
+        "tmal_023",
+        "tmal_030",
+        "tmal_032",
+        "tmal_033"
+      ]
+    },
+    {
+      "cause": "UNKNOWN",
+      "count": 0,
+      "top_sample_ids": []
+    }
+  ],
+  "examples_by_cause": {
+    "DECODER_MISS": [
+      {
+        "sample_id": "tmal_001",
+        "difficulty": "hard",
+        "expected": [
+          "hex",
+          "deflate",
+          "gzip",
+          "string_split"
+        ],
+        "discovered": [],
+        "stop_reason": "NO_APPLICABLE_DECODER",
+        "verdict": "SAFE",
+        "score": 6
+      }
+    ],
+    "WRONG_BEAM_CHOICE": [
+      {
+        "sample_id": "tmal_113",
+        "difficulty": "hard",
+        "expected": [
+          "xor",
+          "string_split",
+          "powershell_encoded"
+        ],
+        "discovered": [
+          "hex"
+        ],
+        "stop_reason": "NO_APPLICABLE_DECODER",
+        "verdict": "SUSPICIOUS",
+        "score": 23
+      },
+      {
+        "sample_id": "tmal_135",
+        "difficulty": "hard",
+        "expected": [
+          "string_reverse",
+          "xor",
+          "deflate",
+          "string_split"
+        ],
+        "discovered": [
+          "string_reverse"
+        ],
+        "stop_reason": "NO_APPLICABLE_DECODER",
+        "verdict": "SAFE",
+        "score": 14
+      }
+    ],
+    "READABILITY_MISJUDGED": [
+      {
+        "sample_id": "tmal_006",
+        "difficulty": "hard",
+        "expected": [
+          "charcodes",
+          "hex",
+          "string_split",
+          "xor"
+        ],
+        "discovered": [
+          "charcodes",
+          "hex"
+        ],
+        "stop_reason": "NO_IMPROVEMENT",
+        "verdict": "SUSPICIOUS",
+        "score": 37
+      },
+      {
+        "sample_id": "tmal_008",
+        "difficulty": "hard",
+        "expected": [
+          "hex",
+          "string_reverse",
+          "gzip",
+          "base64"
+        ],
+        "discovered": [
+          "hex",
+          "string_reverse"
+        ],
+        "stop_reason": "NO_IMPROVEMENT",
+        "verdict": "SUSPICIOUS",
+        "score": 43
+      },
+      {
+        "sample_id": "tmal_010",
+        "difficulty": "hard",
+        "expected": [
+          "hex",
+          "string_split",
+          "powershell_encoded"
+        ],
+        "discovered": [
+          "hex",
+          "string_split"
+        ],
+        "stop_reason": "NO_IMPROVEMENT",
+        "verdict": "FLAGGED",
+        "score": 55
+      },
+      {
+        "sample_id": "tmal_011",
+        "difficulty": "hard",
+        "expected": [
+          "string_split",
+          "deflate",
+          "powershell_encoded"
+        ],
+        "discovered": [
+          "string_split"
+        ],
+        "stop_reason": "TERMINAL_PAYLOAD",
+        "verdict": "SAFE",
+        "score": 18
+      },
+      {
+        "sample_id": "tmal_019",
+        "difficulty": "medium",
+        "expected": [
+          "base64",
+          "charcodes",
+          "powershell_encoded"
+        ],
+        "discovered": [
+          "base64",
+          "charcodes",
+          "powershell_encoded"
+        ],
+        "stop_reason": "NO_IMPROVEMENT",
+        "verdict": "FLAGGED",
+        "score": 61
+      },
+      {
+        "sample_id": "tmal_034",
+        "difficulty": "hard",
+        "expected": [
+          "deflate",
+          "hex",
+          "url",
+          "string_split"
+        ],
+        "discovered": [
+          "deflate",
+          "hex",
+          "url"
+        ],
+        "stop_reason": "NO_IMPROVEMENT",
+        "verdict": "SUSPICIOUS",
+        "score": 51
+      },
+      {
+        "sample_id": "tmal_063",
+        "difficulty": "hard",
+        "expected": [
+          "charcodes",
+          "string_split",
+          "hex",
+          "string_reverse"
+        ],
+        "discovered": [
+          "charcodes",
+          "string_split"
+        ],
+        "stop_reason": "TERMINAL_PAYLOAD",
+        "verdict": "SAFE",
+        "score": 22
+      },
+      {
+        "sample_id": "tmal_066",
+        "difficulty": "medium",
+        "expected": [
+          "deflate",
+          "charcodes",
+          "base64"
+        ],
+        "discovered": [
+          "deflate",
+          "charcodes",
+          "base64"
+        ],
+        "stop_reason": "NO_IMPROVEMENT",
+        "verdict": "FLAGGED",
+        "score": 61
+      },
+      {
+        "sample_id": "tmal_069",
+        "difficulty": "hard",
+        "expected": [
+          "string_reverse",
+          "hex",
+          "string_split",
+          "base64"
+        ],
+        "discovered": [
+          "string_reverse",
+          "hex",
+          "string_split"
+        ],
+        "stop_reason": "TERMINAL_PAYLOAD",
+        "verdict": "SUSPICIOUS",
+        "score": 48
+      },
+      {
+        "sample_id": "tmal_074",
+        "difficulty": "medium",
+        "expected": [
+          "string_reverse",
+          "charcodes",
+          "url"
+        ],
+        "discovered": [
+          "string_reverse",
+          "charcodes",
+          "url"
+        ],
+        "stop_reason": "NO_IMPROVEMENT",
+        "verdict": "FLAGGED",
+        "score": 57
+      }
+    ],
+    "SCORING_MISS": [
+      {
+        "sample_id": "tmal_002",
+        "difficulty": "easy",
+        "expected": [
+          "gzip"
+        ],
+        "discovered": [
+          "gzip"
+        ],
+        "stop_reason": "TERMINAL_PAYLOAD",
+        "verdict": "SAFE",
+        "score": 20
+      },
+      {
+        "sample_id": "tmal_004",
+        "difficulty": "easy",
+        "expected": [
+          "hex"
+        ],
+        "discovered": [
+          "hex"
+        ],
+        "stop_reason": "TERMINAL_PAYLOAD",
+        "verdict": "SAFE",
+        "score": 20
+      },
+      {
+        "sample_id": "tmal_007",
+        "difficulty": "easy",
+        "expected": [
+          "string_split"
+        ],
+        "discovered": [
+          "string_split"
+        ],
+        "stop_reason": "TERMINAL_PAYLOAD",
+        "verdict": "SAFE",
+        "score": 20
+      },
+      {
+        "sample_id": "tmal_009",
+        "difficulty": "easy",
+        "expected": [
+          "xor"
+        ],
+        "discovered": [
+          "xor"
+        ],
+        "stop_reason": "TERMINAL_PAYLOAD",
+        "verdict": "SAFE",
+        "score": 18
+      },
+      {
+        "sample_id": "tmal_013",
+        "difficulty": "easy",
+        "expected": [
+          "deflate"
+        ],
+        "discovered": [
+          "deflate"
+        ],
+        "stop_reason": "TERMINAL_PAYLOAD",
+        "verdict": "SAFE",
+        "score": 20
+      },
+      {
+        "sample_id": "tmal_015",
+        "difficulty": "easy",
+        "expected": [
+          "charcodes"
+        ],
+        "discovered": [
+          "charcodes"
+        ],
+        "stop_reason": "TERMINAL_PAYLOAD",
+        "verdict": "SAFE",
+        "score": 18
+      },
+      {
+        "sample_id": "tmal_023",
+        "difficulty": "easy",
+        "expected": [
+          "deflate"
+        ],
+        "discovered": [
+          "deflate"
+        ],
+        "stop_reason": "TERMINAL_PAYLOAD",
+        "verdict": "SAFE",
+        "score": 20
+      },
+      {
+        "sample_id": "tmal_030",
+        "difficulty": "medium",
+        "expected": [
+          "string_reverse",
+          "charcodes"
+        ],
+        "discovered": [
+          "string_reverse",
+          "charcodes"
+        ],
+        "stop_reason": "TERMINAL_PAYLOAD",
+        "verdict": "SAFE",
+        "score": 22
+      },
+      {
+        "sample_id": "tmal_032",
+        "difficulty": "easy",
+        "expected": [
+          "gzip"
+        ],
+        "discovered": [
+          "gzip"
+        ],
+        "stop_reason": "TERMINAL_PAYLOAD",
+        "verdict": "SAFE",
+        "score": 20
+      },
+      {
+        "sample_id": "tmal_033",
+        "difficulty": "medium",
+        "expected": [
+          "xor",
+          "charcodes"
+        ],
+        "discovered": [
+          "xor",
+          "charcodes"
+        ],
+        "stop_reason": "TERMINAL_PAYLOAD",
+        "verdict": "SAFE",
+        "score": 22
+      }
+    ]
+  }
+}

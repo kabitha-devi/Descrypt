@@ -1,0 +1,2711 @@
+{
+  "meta": {
+    "generated_at": "2026-12-10T16:16:00Z",
+    "config_hash": "70249cca9ef5c669",
+    "dev_seed": 42,
+    "test_seed": 1337
+  },
+  "dev": {
+    "run_name": "dev",
+    "dataset_name": "dev",
+    "dataset_seed": 42,
+    "config_hash": "70249cca9ef5c669",
+    "labeled": true,
+    "metrics": {
+      "sample_counts": {
+        "total": 80,
+        "malicious_like": 60,
+        "benign": 12,
+        "benign_decoy": 8
+      },
+      "headline": {
+        "tool_invoked_rate": {
+          "rate": 0.9833,
+          "ci_low": 0.95,
+          "ci_high": 1.0,
+          "n": 60,
+          "low_sample_size": false
+        },
+        "clean_terminal_payload_rate": {
+          "rate": 0.8833,
+          "ci_low": 0.8,
+          "ci_high": 0.9667,
+          "n": 60,
+          "low_sample_size": false
+        },
+        "partial_credit_rate": {
+          "rate": 0.8667,
+          "ci_low": 0.7667,
+          "ci_high": 0.95,
+          "n": 60,
+          "low_sample_size": false
+        },
+        "exact_chain_match_rate": {
+          "rate": 0.8667,
+          "ci_low": 0.7667,
+          "ci_high": 0.95,
+          "n": 60,
+          "low_sample_size": false
+        },
+        "exact_or_equiv_chain_rate": {
+          "rate": 0.8667,
+          "ci_low": 0.7667,
+          "ci_high": 0.95,
+          "n": 60,
+          "low_sample_size": false
+        }
+      },
+      "chain_category_breakdown": {
+        "exact": 52,
+        "equivalent": 0,
+        "partial": 7,
+        "wrong": 1
+      },
+      "detection_lenient": {
+        "tpr_recall": {
+          "rate": 0.6833,
+          "ci_low": 0.5667,
+          "ci_high": 0.8,
+          "n": 60,
+          "low_sample_size": false
+        },
+        "fpr_benign": {
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "n": 12,
+          "low_sample_size": true
+        },
+        "fpr_benign_decoy": {
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "n": 8,
+          "low_sample_size": true
+        },
+        "precision": 1.0,
+        "f1": 0.8119,
+        "counts": {
+          "tp": 41,
+          "fp": 0,
+          "fn": 19,
+          "tn": 20
+        }
+      },
+      "detection_strict_flagged": {
+        "tpr_recall": {
+          "rate": 0.0167,
+          "ci_low": 0.0,
+          "ci_high": 0.05,
+          "n": 60,
+          "low_sample_size": false
+        },
+        "fpr_benign": {
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "n": 12,
+          "low_sample_size": true
+        },
+        "fpr_benign_decoy": {
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "n": 8,
+          "low_sample_size": true
+        },
+        "precision": 1.0,
+        "f1": 0.0328,
+        "counts": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 59,
+          "tn": 20
+        }
+      },
+      "verdicts_by_label": {
+        "malicious_like": {
+          "SAFE": 19,
+          "SUSPICIOUS": 40,
+          "FLAGGED": 1
+        },
+        "benign": {
+          "SAFE": 12
+        },
+        "benign_decoy": {
+          "SAFE": 8
+        }
+      },
+      "stop_reasons": {
+        "TERMINAL_PAYLOAD": 55,
+        "NO_IMPROVEMENT": 5,
+        "NO_APPLICABLE_DECODER": 20
+      },
+      "by_language": {
+        "javascript": {
+          "tool_invoked_rate": {
+            "rate": 0.9667,
+            "ci_low": 0.9,
+            "ci_high": 1.0,
+            "n": 30,
+            "low_sample_size": false
+          },
+          "clean_terminal_payload_rate": {
+            "rate": 0.8667,
+            "ci_low": 0.7333,
+            "ci_high": 0.9667,
+            "n": 30,
+            "low_sample_size": false
+          },
+          "partial_credit_rate": {
+            "rate": 0.8333,
+            "ci_low": 0.7,
+            "ci_high": 0.9667,
+            "n": 30,
+            "low_sample_size": false
+          },
+          "exact_chain_match_rate": {
+            "rate": 0.8333,
+            "ci_low": 0.7,
+            "ci_high": 0.9667,
+            "n": 30,
+            "low_sample_size": false
+          },
+          "exact_or_equiv_chain_rate": {
+            "rate": 0.8333,
+            "ci_low": 0.7,
+            "ci_high": 0.9667,
+            "n": 30,
+            "low_sample_size": false
+          }
+        },
+        "powershell": {
+          "tool_invoked_rate": {
+            "rate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 30,
+            "low_sample_size": false
+          },
+          "clean_terminal_payload_rate": {
+            "rate": 0.9,
+            "ci_low": 0.8,
+            "ci_high": 1.0,
+            "n": 30,
+            "low_sample_size": false
+          },
+          "partial_credit_rate": {
+            "rate": 0.9,
+            "ci_low": 0.8,
+            "ci_high": 1.0,
+            "n": 30,
+            "low_sample_size": false
+          },
+          "exact_chain_match_rate": {
+            "rate": 0.9,
+            "ci_low": 0.8,
+            "ci_high": 1.0,
+            "n": 30,
+            "low_sample_size": false
+          },
+          "exact_or_equiv_chain_rate": {
+            "rate": 0.9,
+            "ci_low": 0.8,
+            "ci_high": 1.0,
+            "n": 30,
+            "low_sample_size": false
+          }
+        }
+      },
+      "by_difficulty": {
+        "easy": {
+          "tool_invoked_rate": {
+            "rate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 20,
+            "low_sample_size": false
+          },
+          "clean_terminal_payload_rate": {
+            "rate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 20,
+            "low_sample_size": false
+          },
+          "partial_credit_rate": {
+            "rate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 20,
+            "low_sample_size": false
+          },
+          "exact_chain_match_rate": {
+            "rate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 20,
+            "low_sample_size": false
+          },
+          "exact_or_equiv_chain_rate": {
+            "rate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 20,
+            "low_sample_size": false
+          }
+        },
+        "medium": {
+          "tool_invoked_rate": {
+            "rate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 25,
+            "low_sample_size": false
+          },
+          "clean_terminal_payload_rate": {
+            "rate": 0.96,
+            "ci_low": 0.88,
+            "ci_high": 1.0,
+            "n": 25,
+            "low_sample_size": false
+          },
+          "partial_credit_rate": {
+            "rate": 0.92,
+            "ci_low": 0.8,
+            "ci_high": 1.0,
+            "n": 25,
+            "low_sample_size": false
+          },
+          "exact_chain_match_rate": {
+            "rate": 0.92,
+            "ci_low": 0.8,
+            "ci_high": 1.0,
+            "n": 25,
+            "low_sample_size": false
+          },
+          "exact_or_equiv_chain_rate": {
+            "rate": 0.92,
+            "ci_low": 0.8,
+            "ci_high": 1.0,
+            "n": 25,
+            "low_sample_size": false
+          }
+        },
+        "hard": {
+          "tool_invoked_rate": {
+            "rate": 0.9333,
+            "ci_low": 0.8,
+            "ci_high": 1.0,
+            "n": 15,
+            "low_sample_size": true
+          },
+          "clean_terminal_payload_rate": {
+            "rate": 0.6,
+            "ci_low": 0.4,
+            "ci_high": 0.8667,
+            "n": 15,
+            "low_sample_size": true
+          },
+          "partial_credit_rate": {
+            "rate": 0.6,
+            "ci_low": 0.4,
+            "ci_high": 0.8667,
+            "n": 15,
+            "low_sample_size": true
+          },
+          "exact_chain_match_rate": {
+            "rate": 0.6,
+            "ci_low": 0.4,
+            "ci_high": 0.8667,
+            "n": 15,
+            "low_sample_size": true
+          },
+          "exact_or_equiv_chain_rate": {
+            "rate": 0.6,
+            "ci_low": 0.4,
+            "ci_high": 0.8667,
+            "n": 15,
+            "low_sample_size": true
+          }
+        }
+      },
+      "by_cross_language": {
+        "cross_language": {
+          "tool_invoked_rate": {
+            "rate": 0.9167,
+            "ci_low": 0.75,
+            "ci_high": 1.0,
+            "n": 12,
+            "low_sample_size": true
+          },
+          "clean_terminal_payload_rate": {
+            "rate": 0.9167,
+            "ci_low": 0.75,
+            "ci_high": 1.0,
+            "n": 12,
+            "low_sample_size": true
+          },
+          "partial_credit_rate": {
+            "rate": 0.9167,
+            "ci_low": 0.75,
+            "ci_high": 1.0,
+            "n": 12,
+            "low_sample_size": true
+          },
+          "exact_chain_match_rate": {
+            "rate": 0.9167,
+            "ci_low": 0.75,
+            "ci_high": 1.0,
+            "n": 12,
+            "low_sample_size": true
+          },
+          "exact_or_equiv_chain_rate": {
+            "rate": 0.9167,
+            "ci_low": 0.75,
+            "ci_high": 1.0,
+            "n": 12,
+            "low_sample_size": true
+          }
+        },
+        "single_language": {
+          "tool_invoked_rate": {
+            "rate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 48,
+            "low_sample_size": false
+          },
+          "clean_terminal_payload_rate": {
+            "rate": 0.875,
+            "ci_low": 0.7708,
+            "ci_high": 0.9583,
+            "n": 48,
+            "low_sample_size": false
+          },
+          "partial_credit_rate": {
+            "rate": 0.8542,
+            "ci_low": 0.75,
+            "ci_high": 0.9375,
+            "n": 48,
+            "low_sample_size": false
+          },
+          "exact_chain_match_rate": {
+            "rate": 0.8542,
+            "ci_low": 0.75,
+            "ci_high": 0.9375,
+            "n": 48,
+            "low_sample_size": false
+          },
+          "exact_or_equiv_chain_rate": {
+            "rate": 0.8542,
+            "ci_low": 0.75,
+            "ci_high": 0.9375,
+            "n": 48,
+            "low_sample_size": false
+          }
+        }
+      },
+      "by_layer_type": {
+        "base64": {
+          "tool_invoked_rate": {
+            "rate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 16,
+            "low_sample_size": true
+          },
+          "clean_terminal_payload_rate": {
+            "rate": 0.9375,
+            "ci_low": 0.8125,
+            "ci_high": 1.0,
+            "n": 16,
+            "low_sample_size": true
+          },
+          "partial_credit_rate": {
+            "rate": 0.875,
+            "ci_low": 0.6875,
+            "ci_high": 1.0,
+            "n": 16,
+            "low_sample_size": true
+          },
+          "exact_chain_match_rate": {
+            "rate": 0.875,
+            "ci_low": 0.6875,
+            "ci_high": 1.0,
+            "n": 16,
+            "low_sample_size": true
+          },
+          "exact_or_equiv_chain_rate": {
+            "rate": 0.875,
+            "ci_low": 0.6875,
+            "ci_high": 1.0,
+            "n": 16,
+            "low_sample_size": true
+          }
+        },
+        "char_code": {
+          "tool_invoked_rate": {
+            "rate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 19,
+            "low_sample_size": true
+          },
+          "clean_terminal_payload_rate": {
+            "rate": 0.7368,
+            "ci_low": 0.5263,
+            "ci_high": 0.8947,
+            "n": 19,
+            "low_sample_size": true
+          },
+          "partial_credit_rate": {
+            "rate": 0.7368,
+            "ci_low": 0.5263,
+            "ci_high": 0.8947,
+            "n": 19,
+            "low_sample_size": true
+          },
+          "exact_chain_match_rate": {
+            "rate": 0.7368,
+            "ci_low": 0.5263,
+            "ci_high": 0.8947,
+            "n": 19,
+            "low_sample_size": true
+          },
+          "exact_or_equiv_chain_rate": {
+            "rate": 0.7368,
+            "ci_low": 0.5263,
+            "ci_high": 0.8947,
+            "n": 19,
+            "low_sample_size": true
+          }
+        },
+        "deflate_base64": {
+          "tool_invoked_rate": {
+            "rate": 0.9091,
+            "ci_low": 0.7273,
+            "ci_high": 1.0,
+            "n": 11,
+            "low_sample_size": true
+          },
+          "clean_terminal_payload_rate": {
+            "rate": 0.9091,
+            "ci_low": 0.7273,
+            "ci_high": 1.0,
+            "n": 11,
+            "low_sample_size": true
+          },
+          "partial_credit_rate": {
+            "rate": 0.9091,
+            "ci_low": 0.7273,
+            "ci_high": 1.0,
+            "n": 11,
+            "low_sample_size": true
+          },
+          "exact_chain_match_rate": {
+            "rate": 0.9091,
+            "ci_low": 0.7273,
+            "ci_high": 1.0,
+            "n": 11,
+            "low_sample_size": true
+          },
+          "exact_or_equiv_chain_rate": {
+            "rate": 0.9091,
+            "ci_low": 0.7273,
+            "ci_high": 1.0,
+            "n": 11,
+            "low_sample_size": true
+          }
+        },
+        "gzip_base64": {
+          "tool_invoked_rate": {
+            "rate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 14,
+            "low_sample_size": true
+          },
+          "clean_terminal_payload_rate": {
+            "rate": 0.9286,
+            "ci_low": 0.7857,
+            "ci_high": 1.0,
+            "n": 14,
+            "low_sample_size": true
+          },
+          "partial_credit_rate": {
+            "rate": 0.9286,
+            "ci_low": 0.7857,
+            "ci_high": 1.0,
+            "n": 14,
+            "low_sample_size": true
+          },
+          "exact_chain_match_rate": {
+            "rate": 0.9286,
+            "ci_low": 0.7857,
+            "ci_high": 1.0,
+            "n": 14,
+            "low_sample_size": true
+          },
+          "exact_or_equiv_chain_rate": {
+            "rate": 0.9286,
+            "ci_low": 0.7857,
+            "ci_high": 1.0,
+            "n": 14,
+            "low_sample_size": true
+          }
+        },
+        "hex": {
+          "tool_invoked_rate": {
+            "rate": 0.9231,
+            "ci_low": 0.7692,
+            "ci_high": 1.0,
+            "n": 13,
+            "low_sample_size": true
+          },
+          "clean_terminal_payload_rate": {
+            "rate": 0.8462,
+            "ci_low": 0.6154,
+            "ci_high": 1.0,
+            "n": 13,
+            "low_sample_size": true
+          },
+          "partial_credit_rate": {
+            "rate": 0.7692,
+            "ci_low": 0.5385,
+            "ci_high": 1.0,
+            "n": 13,
+            "low_sample_size": true
+          },
+          "exact_chain_match_rate": {
+            "rate": 0.7692,
+            "ci_low": 0.5385,
+            "ci_high": 1.0,
+            "n": 13,
+            "low_sample_size": true
+          },
+          "exact_or_equiv_chain_rate": {
+            "rate": 0.7692,
+            "ci_low": 0.5385,
+            "ci_high": 1.0,
+            "n": 13,
+            "low_sample_size": true
+          }
+        },
+        "ps_encoded_command": {
+          "tool_invoked_rate": {
+            "rate": 0.8333,
+            "ci_low": 0.5,
+            "ci_high": 1.0,
+            "n": 6,
+            "low_sample_size": true
+          },
+          "clean_terminal_payload_rate": {
+            "rate": 0.8333,
+            "ci_low": 0.5,
+            "ci_high": 1.0,
+            "n": 6,
+            "low_sample_size": true
+          },
+          "partial_credit_rate": {
+            "rate": 0.8333,
+            "ci_low": 0.5,
+            "ci_high": 1.0,
+            "n": 6,
+            "low_sample_size": true
+          },
+          "exact_chain_match_rate": {
+            "rate": 0.8333,
+            "ci_low": 0.5,
+            "ci_high": 1.0,
+            "n": 6,
+            "low_sample_size": true
+          },
+          "exact_or_equiv_chain_rate": {
+            "rate": 0.8333,
+            "ci_low": 0.5,
+            "ci_high": 1.0,
+            "n": 6,
+            "low_sample_size": true
+          }
+        },
+        "string_reverse": {
+          "tool_invoked_rate": {
+            "rate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 12,
+            "low_sample_size": true
+          },
+          "clean_terminal_payload_rate": {
+            "rate": 0.9167,
+            "ci_low": 0.75,
+            "ci_high": 1.0,
+            "n": 12,
+            "low_sample_size": true
+          },
+          "partial_credit_rate": {
+            "rate": 0.9167,
+            "ci_low": 0.75,
+            "ci_high": 1.0,
+            "n": 12,
+            "low_sample_size": true
+          },
+          "exact_chain_match_rate": {
+            "rate": 0.9167,
+            "ci_low": 0.75,
+            "ci_high": 1.0,
+            "n": 12,
+            "low_sample_size": true
+          },
+          "exact_or_equiv_chain_rate": {
+            "rate": 0.9167,
+            "ci_low": 0.75,
+            "ci_high": 1.0,
+            "n": 12,
+            "low_sample_size": true
+          }
+        },
+        "string_split": {
+          "tool_invoked_rate": {
+            "rate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 12,
+            "low_sample_size": true
+          },
+          "clean_terminal_payload_rate": {
+            "rate": 0.75,
+            "ci_low": 0.5,
+            "ci_high": 1.0,
+            "n": 12,
+            "low_sample_size": true
+          },
+          "partial_credit_rate": {
+            "rate": 0.75,
+            "ci_low": 0.5,
+            "ci_high": 1.0,
+            "n": 12,
+            "low_sample_size": true
+          },
+          "exact_chain_match_rate": {
+            "rate": 0.75,
+            "ci_low": 0.5,
+            "ci_high": 1.0,
+            "n": 12,
+            "low_sample_size": true
+          },
+          "exact_or_equiv_chain_rate": {
+            "rate": 0.75,
+            "ci_low": 0.5,
+            "ci_high": 1.0,
+            "n": 12,
+            "low_sample_size": true
+          }
+        },
+        "url": {
+          "tool_invoked_rate": {
+            "rate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 12,
+            "low_sample_size": true
+          },
+          "clean_terminal_payload_rate": {
+            "rate": 0.6667,
+            "ci_low": 0.4167,
+            "ci_high": 0.9167,
+            "n": 12,
+            "low_sample_size": true
+          },
+          "partial_credit_rate": {
+            "rate": 0.5833,
+            "ci_low": 0.3333,
+            "ci_high": 0.8333,
+            "n": 12,
+            "low_sample_size": true
+          },
+          "exact_chain_match_rate": {
+            "rate": 0.5833,
+            "ci_low": 0.3333,
+            "ci_high": 0.8333,
+            "n": 12,
+            "low_sample_size": true
+          },
+          "exact_or_equiv_chain_rate": {
+            "rate": 0.5833,
+            "ci_low": 0.3333,
+            "ci_high": 0.8333,
+            "n": 12,
+            "low_sample_size": true
+          }
+        },
+        "xor_hex": {
+          "tool_invoked_rate": {
+            "rate": 0.9375,
+            "ci_low": 0.8125,
+            "ci_high": 1.0,
+            "n": 16,
+            "low_sample_size": true
+          },
+          "clean_terminal_payload_rate": {
+            "rate": 0.6875,
+            "ci_low": 0.4375,
+            "ci_high": 0.875,
+            "n": 16,
+            "low_sample_size": true
+          },
+          "partial_credit_rate": {
+            "rate": 0.6875,
+            "ci_low": 0.4375,
+            "ci_high": 0.875,
+            "n": 16,
+            "low_sample_size": true
+          },
+          "exact_chain_match_rate": {
+            "rate": 0.6875,
+            "ci_low": 0.4375,
+            "ci_high": 0.875,
+            "n": 16,
+            "low_sample_size": true
+          },
+          "exact_or_equiv_chain_rate": {
+            "rate": 0.6875,
+            "ci_low": 0.4375,
+            "ci_high": 0.875,
+            "n": 16,
+            "low_sample_size": true
+          }
+        }
+      },
+      "indicator_recall": {
+        "overall": {
+          "rate": 0.8741,
+          "ci_low": 0.8148,
+          "ci_high": 0.9259,
+          "n": 135,
+          "low_sample_size": false
+        },
+        "found": 118,
+        "total": 135,
+        "by_difficulty": {
+          "easy": {
+            "rate": 0.9556,
+            "ci_low": 0.8889,
+            "ci_high": 1.0,
+            "n": 45,
+            "low_sample_size": false
+          },
+          "medium": {
+            "rate": 0.9434,
+            "ci_low": 0.8679,
+            "ci_high": 1.0,
+            "n": 53,
+            "low_sample_size": false
+          },
+          "hard": {
+            "rate": 0.6757,
+            "ci_low": 0.5135,
+            "ci_high": 0.8378,
+            "n": 37,
+            "low_sample_size": false
+          }
+        }
+      },
+      "efficiency": {
+        "median_ms": 10.82,
+        "p95_ms": 92.91,
+        "avg_layers_peeled": 1.475,
+        "total_bytes_processed": 70389
+      },
+      "decoupling": {
+        "low_score_count": 19,
+        "unpacked_despite_low_score": {
+          "rate": 0.9474,
+          "ci_low": 0.8421,
+          "ci_high": 1.0,
+          "n": 19,
+          "low_sample_size": true
+        },
+        "explanation": "Fraction of malicious_like samples that scored below the SUSPICIOUS threshold (<25, e.g., harmless single-layer demos) yet still had at least 1 encoding layer peeled."
+      }
+    }
+  },
+  "test": {
+    "run_name": "test",
+    "dataset_name": "test",
+    "dataset_seed": 1337,
+    "config_hash": "70249cca9ef5c669",
+    "labeled": true,
+    "metrics": {
+      "sample_counts": {
+        "total": 225,
+        "malicious_like": 150,
+        "benign": 50,
+        "benign_decoy": 25
+      },
+      "headline": {
+        "tool_invoked_rate": {
+          "rate": 0.9933,
+          "ci_low": 0.98,
+          "ci_high": 1.0,
+          "n": 150,
+          "low_sample_size": false
+        },
+        "clean_terminal_payload_rate": {
+          "rate": 0.7933,
+          "ci_low": 0.7267,
+          "ci_high": 0.8533,
+          "n": 150,
+          "low_sample_size": false
+        },
+        "partial_credit_rate": {
+          "rate": 0.82,
+          "ci_low": 0.76,
+          "ci_high": 0.88,
+          "n": 150,
+          "low_sample_size": false
+        },
+        "exact_chain_match_rate": {
+          "rate": 0.82,
+          "ci_low": 0.76,
+          "ci_high": 0.88,
+          "n": 150,
+          "low_sample_size": false
+        },
+        "exact_or_equiv_chain_rate": {
+          "rate": 0.82,
+          "ci_low": 0.76,
+          "ci_high": 0.88,
+          "n": 150,
+          "low_sample_size": false
+        }
+      },
+      "chain_category_breakdown": {
+        "exact": 123,
+        "equivalent": 0,
+        "partial": 25,
+        "wrong": 2
+      },
+      "detection_lenient": {
+        "tpr_recall": {
+          "rate": 0.6133,
+          "ci_low": 0.54,
+          "ci_high": 0.7,
+          "n": 150,
+          "low_sample_size": false
+        },
+        "fpr_benign": {
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "n": 50,
+          "low_sample_size": false
+        },
+        "fpr_benign_decoy": {
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "n": 25,
+          "low_sample_size": false
+        },
+        "precision": 1.0,
+        "f1": 0.7603,
+        "counts": {
+          "tp": 92,
+          "fp": 0,
+          "fn": 58,
+          "tn": 75
+        }
+      },
+      "detection_strict_flagged": {
+        "tpr_recall": {
+          "rate": 0.08,
+          "ci_low": 0.04,
+          "ci_high": 0.1267,
+          "n": 150,
+          "low_sample_size": false
+        },
+        "fpr_benign": {
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "n": 50,
+          "low_sample_size": false
+        },
+        "fpr_benign_decoy": {
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "n": 25,
+          "low_sample_size": false
+        },
+        "precision": 1.0,
+        "f1": 0.1481,
+        "counts": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 138,
+          "tn": 75
+        }
+      },
+      "verdicts_by_label": {
+        "malicious_like": {
+          "SAFE": 58,
+          "SUSPICIOUS": 80,
+          "FLAGGED": 12
+        },
+        "benign": {
+          "SAFE": 50
+        },
+        "benign_decoy": {
+          "SAFE": 25
+        }
+      },
+      "stop_reasons": {
+        "NO_APPLICABLE_DECODER": 75,
+        "TERMINAL_PAYLOAD": 132,
+        "NO_IMPROVEMENT": 18
+      },
+      "by_language": {
+        "javascript": {
+          "tool_invoked_rate": {
+            "rate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 75,
+            "low_sample_size": false
+          },
+          "clean_terminal_payload_rate": {
+            "rate": 0.8133,
+            "ci_low": 0.72,
+            "ci_high": 0.8933,
+            "n": 75,
+            "low_sample_size": false
+          },
+          "partial_credit_rate": {
+            "rate": 0.8667,
+            "ci_low": 0.7867,
+            "ci_high": 0.9333,
+            "n": 75,
+            "low_sample_size": false
+          },
+          "exact_chain_match_rate": {
+            "rate": 0.8667,
+            "ci_low": 0.7867,
+            "ci_high": 0.9333,
+            "n": 75,
+            "low_sample_size": false
+          },
+          "exact_or_equiv_chain_rate": {
+            "rate": 0.8667,
+            "ci_low": 0.7867,
+            "ci_high": 0.9333,
+            "n": 75,
+            "low_sample_size": false
+          }
+        },
+        "powershell": {
+          "tool_invoked_rate": {
+            "rate": 0.9867,
+            "ci_low": 0.96,
+            "ci_high": 1.0,
+            "n": 75,
+            "low_sample_size": false
+          },
+          "clean_terminal_payload_rate": {
+            "rate": 0.7733,
+            "ci_low": 0.6667,
+            "ci_high": 0.8667,
+            "n": 75,
+            "low_sample_size": false
+          },
+          "partial_credit_rate": {
+            "rate": 0.7733,
+            "ci_low": 0.6667,
+            "ci_high": 0.8667,
+            "n": 75,
+            "low_sample_size": false
+          },
+          "exact_chain_match_rate": {
+            "rate": 0.7733,
+            "ci_low": 0.6667,
+            "ci_high": 0.8667,
+            "n": 75,
+            "low_sample_size": false
+          },
+          "exact_or_equiv_chain_rate": {
+            "rate": 0.7733,
+            "ci_low": 0.6667,
+            "ci_high": 0.8667,
+            "n": 75,
+            "low_sample_size": false
+          }
+        }
+      },
+      "by_difficulty": {
+        "easy": {
+          "tool_invoked_rate": {
+            "rate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 50,
+            "low_sample_size": false
+          },
+          "clean_terminal_payload_rate": {
+            "rate": 0.98,
+            "ci_low": 0.94,
+            "ci_high": 1.0,
+            "n": 50,
+            "low_sample_size": false
+          },
+          "partial_credit_rate": {
+            "rate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 50,
+            "low_sample_size": false
+          },
+          "exact_chain_match_rate": {
+            "rate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 50,
+            "low_sample_size": false
+          },
+          "exact_or_equiv_chain_rate": {
+            "rate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 50,
+            "low_sample_size": false
+          }
+        },
+        "medium": {
+          "tool_invoked_rate": {
+            "rate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 62,
+            "low_sample_size": false
+          },
+          "clean_terminal_payload_rate": {
+            "rate": 0.8387,
+            "ci_low": 0.7419,
+            "ci_high": 0.9355,
+            "n": 62,
+            "low_sample_size": false
+          },
+          "partial_credit_rate": {
+            "rate": 0.8871,
+            "ci_low": 0.8065,
+            "ci_high": 0.9677,
+            "n": 62,
+            "low_sample_size": false
+          },
+          "exact_chain_match_rate": {
+            "rate": 0.8871,
+            "ci_low": 0.8065,
+            "ci_high": 0.9677,
+            "n": 62,
+            "low_sample_size": false
+          },
+          "exact_or_equiv_chain_rate": {
+            "rate": 0.8871,
+            "ci_low": 0.8065,
+            "ci_high": 0.9677,
+            "n": 62,
+            "low_sample_size": false
+          }
+        },
+        "hard": {
+          "tool_invoked_rate": {
+            "rate": 0.9737,
+            "ci_low": 0.9211,
+            "ci_high": 1.0,
+            "n": 38,
+            "low_sample_size": false
+          },
+          "clean_terminal_payload_rate": {
+            "rate": 0.4737,
+            "ci_low": 0.3158,
+            "ci_high": 0.6316,
+            "n": 38,
+            "low_sample_size": false
+          },
+          "partial_credit_rate": {
+            "rate": 0.4737,
+            "ci_low": 0.3158,
+            "ci_high": 0.6316,
+            "n": 38,
+            "low_sample_size": false
+          },
+          "exact_chain_match_rate": {
+            "rate": 0.4737,
+            "ci_low": 0.3158,
+            "ci_high": 0.6316,
+            "n": 38,
+            "low_sample_size": false
+          },
+          "exact_or_equiv_chain_rate": {
+            "rate": 0.4737,
+            "ci_low": 0.3158,
+            "ci_high": 0.6316,
+            "n": 38,
+            "low_sample_size": false
+          }
+        }
+      },
+      "by_cross_language": {
+        "cross_language": {
+          "tool_invoked_rate": {
+            "rate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 27,
+            "low_sample_size": false
+          },
+          "clean_terminal_payload_rate": {
+            "rate": 0.7037,
+            "ci_low": 0.5185,
+            "ci_high": 0.8889,
+            "n": 27,
+            "low_sample_size": false
+          },
+          "partial_credit_rate": {
+            "rate": 0.7778,
+            "ci_low": 0.6296,
+            "ci_high": 0.9259,
+            "n": 27,
+            "low_sample_size": false
+          },
+          "exact_chain_match_rate": {
+            "rate": 0.7778,
+            "ci_low": 0.6296,
+            "ci_high": 0.9259,
+            "n": 27,
+            "low_sample_size": false
+          },
+          "exact_or_equiv_chain_rate": {
+            "rate": 0.7778,
+            "ci_low": 0.6296,
+            "ci_high": 0.9259,
+            "n": 27,
+            "low_sample_size": false
+          }
+        },
+        "single_language": {
+          "tool_invoked_rate": {
+            "rate": 0.9919,
+            "ci_low": 0.9756,
+            "ci_high": 1.0,
+            "n": 123,
+            "low_sample_size": false
+          },
+          "clean_terminal_payload_rate": {
+            "rate": 0.813,
+            "ci_low": 0.748,
+            "ci_high": 0.878,
+            "n": 123,
+            "low_sample_size": false
+          },
+          "partial_credit_rate": {
+            "rate": 0.8293,
+            "ci_low": 0.7642,
+            "ci_high": 0.8943,
+            "n": 123,
+            "low_sample_size": false
+          },
+          "exact_chain_match_rate": {
+            "rate": 0.8293,
+            "ci_low": 0.7642,
+            "ci_high": 0.8943,
+            "n": 123,
+            "low_sample_size": false
+          },
+          "exact_or_equiv_chain_rate": {
+            "rate": 0.8293,
+            "ci_low": 0.7642,
+            "ci_high": 0.8943,
+            "n": 123,
+            "low_sample_size": false
+          }
+        }
+      },
+      "by_layer_type": {
+        "base64": {
+          "tool_invoked_rate": {
+            "rate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 39,
+            "low_sample_size": false
+          },
+          "clean_terminal_payload_rate": {
+            "rate": 0.7949,
+            "ci_low": 0.6667,
+            "ci_high": 0.9231,
+            "n": 39,
+            "low_sample_size": false
+          },
+          "partial_credit_rate": {
+            "rate": 0.8462,
+            "ci_low": 0.7436,
+            "ci_high": 0.9487,
+            "n": 39,
+            "low_sample_size": false
+          },
+          "exact_chain_match_rate": {
+            "rate": 0.8462,
+            "ci_low": 0.7436,
+            "ci_high": 0.9487,
+            "n": 39,
+            "low_sample_size": false
+          },
+          "exact_or_equiv_chain_rate": {
+            "rate": 0.8462,
+            "ci_low": 0.7436,
+            "ci_high": 0.9487,
+            "n": 39,
+            "low_sample_size": false
+          }
+        },
+        "char_code": {
+          "tool_invoked_rate": {
+            "rate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 35,
+            "low_sample_size": false
+          },
+          "clean_terminal_payload_rate": {
+            "rate": 0.5714,
+            "ci_low": 0.4,
+            "ci_high": 0.7429,
+            "n": 35,
+            "low_sample_size": false
+          },
+          "partial_credit_rate": {
+            "rate": 0.6857,
+            "ci_low": 0.5429,
+            "ci_high": 0.8286,
+            "n": 35,
+            "low_sample_size": false
+          },
+          "exact_chain_match_rate": {
+            "rate": 0.6857,
+            "ci_low": 0.5429,
+            "ci_high": 0.8286,
+            "n": 35,
+            "low_sample_size": false
+          },
+          "exact_or_equiv_chain_rate": {
+            "rate": 0.6857,
+            "ci_low": 0.5429,
+            "ci_high": 0.8286,
+            "n": 35,
+            "low_sample_size": false
+          }
+        },
+        "deflate_base64": {
+          "tool_invoked_rate": {
+            "rate": 0.9778,
+            "ci_low": 0.9333,
+            "ci_high": 1.0,
+            "n": 45,
+            "low_sample_size": false
+          },
+          "clean_terminal_payload_rate": {
+            "rate": 0.8,
+            "ci_low": 0.6667,
+            "ci_high": 0.9111,
+            "n": 45,
+            "low_sample_size": false
+          },
+          "partial_credit_rate": {
+            "rate": 0.8222,
+            "ci_low": 0.7111,
+            "ci_high": 0.9333,
+            "n": 45,
+            "low_sample_size": false
+          },
+          "exact_chain_match_rate": {
+            "rate": 0.8222,
+            "ci_low": 0.7111,
+            "ci_high": 0.9333,
+            "n": 45,
+            "low_sample_size": false
+          },
+          "exact_or_equiv_chain_rate": {
+            "rate": 0.8222,
+            "ci_low": 0.7111,
+            "ci_high": 0.9333,
+            "n": 45,
+            "low_sample_size": false
+          }
+        },
+        "gzip_base64": {
+          "tool_invoked_rate": {
+            "rate": 0.9744,
+            "ci_low": 0.9231,
+            "ci_high": 1.0,
+            "n": 39,
+            "low_sample_size": false
+          },
+          "clean_terminal_payload_rate": {
+            "rate": 0.8205,
+            "ci_low": 0.6923,
+            "ci_high": 0.9231,
+            "n": 39,
+            "low_sample_size": false
+          },
+          "partial_credit_rate": {
+            "rate": 0.8205,
+            "ci_low": 0.6923,
+            "ci_high": 0.9231,
+            "n": 39,
+            "low_sample_size": false
+          },
+          "exact_chain_match_rate": {
+            "rate": 0.8205,
+            "ci_low": 0.6923,
+            "ci_high": 0.9231,
+            "n": 39,
+            "low_sample_size": false
+          },
+          "exact_or_equiv_chain_rate": {
+            "rate": 0.8205,
+            "ci_low": 0.6923,
+            "ci_high": 0.9231,
+            "n": 39,
+            "low_sample_size": false
+          }
+        },
+        "hex": {
+          "tool_invoked_rate": {
+            "rate": 0.9688,
+            "ci_low": 0.875,
+            "ci_high": 1.0,
+            "n": 32,
+            "low_sample_size": false
+          },
+          "clean_terminal_payload_rate": {
+            "rate": 0.6562,
+            "ci_low": 0.5,
+            "ci_high": 0.8125,
+            "n": 32,
+            "low_sample_size": false
+          },
+          "partial_credit_rate": {
+            "rate": 0.6562,
+            "ci_low": 0.5,
+            "ci_high": 0.8125,
+            "n": 32,
+            "low_sample_size": false
+          },
+          "exact_chain_match_rate": {
+            "rate": 0.6562,
+            "ci_low": 0.5,
+            "ci_high": 0.8125,
+            "n": 32,
+            "low_sample_size": false
+          },
+          "exact_or_equiv_chain_rate": {
+            "rate": 0.6562,
+            "ci_low": 0.5,
+            "ci_high": 0.8125,
+            "n": 32,
+            "low_sample_size": false
+          }
+        },
+        "ps_encoded_command": {
+          "tool_invoked_rate": {
+            "rate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 19,
+            "low_sample_size": true
+          },
+          "clean_terminal_payload_rate": {
+            "rate": 0.5789,
+            "ci_low": 0.3684,
+            "ci_high": 0.7895,
+            "n": 19,
+            "low_sample_size": true
+          },
+          "partial_credit_rate": {
+            "rate": 0.5789,
+            "ci_low": 0.3158,
+            "ci_high": 0.7895,
+            "n": 19,
+            "low_sample_size": true
+          },
+          "exact_chain_match_rate": {
+            "rate": 0.5789,
+            "ci_low": 0.3158,
+            "ci_high": 0.7895,
+            "n": 19,
+            "low_sample_size": true
+          },
+          "exact_or_equiv_chain_rate": {
+            "rate": 0.5789,
+            "ci_low": 0.3158,
+            "ci_high": 0.7895,
+            "n": 19,
+            "low_sample_size": true
+          }
+        },
+        "string_reverse": {
+          "tool_invoked_rate": {
+            "rate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 42,
+            "low_sample_size": false
+          },
+          "clean_terminal_payload_rate": {
+            "rate": 0.6667,
+            "ci_low": 0.5238,
+            "ci_high": 0.8095,
+            "n": 42,
+            "low_sample_size": false
+          },
+          "partial_credit_rate": {
+            "rate": 0.6905,
+            "ci_low": 0.5476,
+            "ci_high": 0.8333,
+            "n": 42,
+            "low_sample_size": false
+          },
+          "exact_chain_match_rate": {
+            "rate": 0.6905,
+            "ci_low": 0.5476,
+            "ci_high": 0.8333,
+            "n": 42,
+            "low_sample_size": false
+          },
+          "exact_or_equiv_chain_rate": {
+            "rate": 0.6905,
+            "ci_low": 0.5476,
+            "ci_high": 0.8333,
+            "n": 42,
+            "low_sample_size": false
+          }
+        },
+        "string_split": {
+          "tool_invoked_rate": {
+            "rate": 0.975,
+            "ci_low": 0.925,
+            "ci_high": 1.0,
+            "n": 40,
+            "low_sample_size": false
+          },
+          "clean_terminal_payload_rate": {
+            "rate": 0.5,
+            "ci_low": 0.35,
+            "ci_high": 0.65,
+            "n": 40,
+            "low_sample_size": false
+          },
+          "partial_credit_rate": {
+            "rate": 0.55,
+            "ci_low": 0.4,
+            "ci_high": 0.7,
+            "n": 40,
+            "low_sample_size": false
+          },
+          "exact_chain_match_rate": {
+            "rate": 0.55,
+            "ci_low": 0.4,
+            "ci_high": 0.7,
+            "n": 40,
+            "low_sample_size": false
+          },
+          "exact_or_equiv_chain_rate": {
+            "rate": 0.55,
+            "ci_low": 0.4,
+            "ci_high": 0.7,
+            "n": 40,
+            "low_sample_size": false
+          }
+        },
+        "url": {
+          "tool_invoked_rate": {
+            "rate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 24,
+            "low_sample_size": false
+          },
+          "clean_terminal_payload_rate": {
+            "rate": 0.7917,
+            "ci_low": 0.625,
+            "ci_high": 0.9167,
+            "n": 24,
+            "low_sample_size": false
+          },
+          "partial_credit_rate": {
+            "rate": 0.7917,
+            "ci_low": 0.625,
+            "ci_high": 0.9583,
+            "n": 24,
+            "low_sample_size": false
+          },
+          "exact_chain_match_rate": {
+            "rate": 0.7917,
+            "ci_low": 0.625,
+            "ci_high": 0.9583,
+            "n": 24,
+            "low_sample_size": false
+          },
+          "exact_or_equiv_chain_rate": {
+            "rate": 0.7917,
+            "ci_low": 0.625,
+            "ci_high": 0.9583,
+            "n": 24,
+            "low_sample_size": false
+          }
+        },
+        "xor_hex": {
+          "tool_invoked_rate": {
+            "rate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 26,
+            "low_sample_size": false
+          },
+          "clean_terminal_payload_rate": {
+            "rate": 0.8077,
+            "ci_low": 0.6538,
+            "ci_high": 0.9231,
+            "n": 26,
+            "low_sample_size": false
+          },
+          "partial_credit_rate": {
+            "rate": 0.8077,
+            "ci_low": 0.6538,
+            "ci_high": 0.9231,
+            "n": 26,
+            "low_sample_size": false
+          },
+          "exact_chain_match_rate": {
+            "rate": 0.8077,
+            "ci_low": 0.6538,
+            "ci_high": 0.9231,
+            "n": 26,
+            "low_sample_size": false
+          },
+          "exact_or_equiv_chain_rate": {
+            "rate": 0.8077,
+            "ci_low": 0.6538,
+            "ci_high": 0.9231,
+            "n": 26,
+            "low_sample_size": false
+          }
+        }
+      },
+      "indicator_recall": {
+        "overall": {
+          "rate": 0.769,
+          "ci_low": 0.7204,
+          "ci_high": 0.8116,
+          "n": 329,
+          "low_sample_size": false
+        },
+        "found": 253,
+        "total": 329,
+        "by_difficulty": {
+          "easy": {
+            "rate": 0.9052,
+            "ci_low": 0.8448,
+            "ci_high": 0.9569,
+            "n": 116,
+            "low_sample_size": false
+          },
+          "medium": {
+            "rate": 0.8333,
+            "ci_low": 0.7698,
+            "ci_high": 0.8968,
+            "n": 126,
+            "low_sample_size": false
+          },
+          "hard": {
+            "rate": 0.4943,
+            "ci_low": 0.3908,
+            "ci_high": 0.6092,
+            "n": 87,
+            "low_sample_size": false
+          }
+        }
+      },
+      "efficiency": {
+        "median_ms": 10.54,
+        "p95_ms": 87.62,
+        "avg_layers_peeled": 1.333,
+        "total_bytes_processed": 192029
+      },
+      "decoupling": {
+        "low_score_count": 59,
+        "unpacked_despite_low_score": {
+          "rate": 0.9831,
+          "ci_low": 0.9492,
+          "ci_high": 1.0,
+          "n": 59,
+          "low_sample_size": false
+        },
+        "explanation": "Fraction of malicious_like samples that scored below the SUSPICIOUS threshold (<25, e.g., harmless single-layer demos) yet still had at least 1 encoding layer peeled."
+      }
+    }
+  },
+  "baselines": {
+    "comparison_table": [
+      {
+        "name": "DeScrypt (Full Beam=3)",
+        "tool_invoked_rate": {
+          "rate": 0.9933,
+          "ci_low": 0.98,
+          "ci_high": 1.0,
+          "n": 150,
+          "low_sample_size": false
+        },
+        "clean_terminal_payload_rate": {
+          "rate": 0.7933,
+          "ci_low": 0.7267,
+          "ci_high": 0.8533,
+          "n": 150,
+          "low_sample_size": false
+        },
+        "exact_or_equiv_chain_rate": {
+          "rate": 0.82,
+          "ci_low": 0.76,
+          "ci_high": 0.88,
+          "n": 150,
+          "low_sample_size": false
+        }
+      },
+      {
+        "name": "Baseline A: Base64 single-pass",
+        "tool_invoked_rate": {
+          "rate": 0.24,
+          "ci_low": 0.1733,
+          "ci_high": 0.3067,
+          "n": 150,
+          "low_sample_size": false
+        },
+        "clean_terminal_payload_rate": {
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "n": 150,
+          "low_sample_size": false
+        },
+        "exact_or_equiv_chain_rate": {
+          "rate": 0.0267,
+          "ci_low": 0.0,
+          "ci_high": 0.0533,
+          "n": 150,
+          "low_sample_size": false
+        }
+      },
+      {
+        "name": "Baseline B (compression loop)",
+        "tool_invoked_rate": {
+          "rate": 0.28,
+          "ci_low": 0.2133,
+          "ci_high": 0.36,
+          "n": 150,
+          "low_sample_size": false
+        },
+        "clean_terminal_payload_rate": {
+          "rate": 0.1067,
+          "ci_low": 0.06,
+          "ci_high": 0.1533,
+          "n": 150,
+          "low_sample_size": false
+        },
+        "exact_or_equiv_chain_rate": {
+          "rate": 0.1067,
+          "ci_low": 0.06,
+          "ci_high": 0.1533,
+          "n": 150,
+          "low_sample_size": false
+        },
+        "label": "Baseline B Best (Baseline B (compression loop))"
+      },
+      {
+        "name": "Baseline B (charcodes loop)",
+        "tool_invoked_rate": {
+          "rate": 0.1067,
+          "ci_low": 0.06,
+          "ci_high": 0.16,
+          "n": 150,
+          "low_sample_size": false
+        },
+        "clean_terminal_payload_rate": {
+          "rate": 0.0267,
+          "ci_low": 0.0067,
+          "ci_high": 0.0533,
+          "n": 150,
+          "low_sample_size": false
+        },
+        "exact_or_equiv_chain_rate": {
+          "rate": 0.0267,
+          "ci_low": 0.0067,
+          "ci_high": 0.0533,
+          "n": 150,
+          "low_sample_size": false
+        },
+        "label": "Baseline B Worst (Baseline B (charcodes loop))"
+      },
+      {
+        "name": "Baseline C: Greedy (beam=1)",
+        "tool_invoked_rate": {
+          "rate": 0.9933,
+          "ci_low": 0.98,
+          "ci_high": 1.0,
+          "n": 150,
+          "low_sample_size": false
+        },
+        "clean_terminal_payload_rate": {
+          "rate": 0.72,
+          "ci_low": 0.6467,
+          "ci_high": 0.8,
+          "n": 150,
+          "low_sample_size": false
+        },
+        "exact_or_equiv_chain_rate": {
+          "rate": 0.7533,
+          "ci_low": 0.68,
+          "ci_high": 0.82,
+          "n": 150,
+          "low_sample_size": false
+        }
+      }
+    ],
+    "single_decoder_details": [
+      {
+        "name": "Baseline B (base64 loop)",
+        "tool_invoked_rate": {
+          "rate": 0.24,
+          "ci_low": 0.1733,
+          "ci_high": 0.3067,
+          "n": 150,
+          "low_sample_size": false
+        },
+        "clean_terminal_payload_rate": {
+          "rate": 0.0333,
+          "ci_low": 0.0067,
+          "ci_high": 0.0667,
+          "n": 150,
+          "low_sample_size": false
+        },
+        "exact_or_equiv_chain_rate": {
+          "rate": 0.0333,
+          "ci_low": 0.0067,
+          "ci_high": 0.0667,
+          "n": 150,
+          "low_sample_size": false
+        }
+      },
+      {
+        "name": "Baseline B (charcodes loop)",
+        "tool_invoked_rate": {
+          "rate": 0.1067,
+          "ci_low": 0.06,
+          "ci_high": 0.16,
+          "n": 150,
+          "low_sample_size": false
+        },
+        "clean_terminal_payload_rate": {
+          "rate": 0.0267,
+          "ci_low": 0.0067,
+          "ci_high": 0.0533,
+          "n": 150,
+          "low_sample_size": false
+        },
+        "exact_or_equiv_chain_rate": {
+          "rate": 0.0267,
+          "ci_low": 0.0067,
+          "ci_high": 0.0533,
+          "n": 150,
+          "low_sample_size": false
+        }
+      },
+      {
+        "name": "Baseline B (compression loop)",
+        "tool_invoked_rate": {
+          "rate": 0.28,
+          "ci_low": 0.2133,
+          "ci_high": 0.36,
+          "n": 150,
+          "low_sample_size": false
+        },
+        "clean_terminal_payload_rate": {
+          "rate": 0.1067,
+          "ci_low": 0.06,
+          "ci_high": 0.1533,
+          "n": 150,
+          "low_sample_size": false
+        },
+        "exact_or_equiv_chain_rate": {
+          "rate": 0.1067,
+          "ci_low": 0.06,
+          "ci_high": 0.1533,
+          "n": 150,
+          "low_sample_size": false
+        }
+      },
+      {
+        "name": "Baseline B (hex_url loop)",
+        "tool_invoked_rate": {
+          "rate": 0.1667,
+          "ci_low": 0.1133,
+          "ci_high": 0.2267,
+          "n": 150,
+          "low_sample_size": false
+        },
+        "clean_terminal_payload_rate": {
+          "rate": 0.0667,
+          "ci_low": 0.0267,
+          "ci_high": 0.1067,
+          "n": 150,
+          "low_sample_size": false
+        },
+        "exact_or_equiv_chain_rate": {
+          "rate": 0.0667,
+          "ci_low": 0.0267,
+          "ci_high": 0.1067,
+          "n": 150,
+          "low_sample_size": false
+        }
+      },
+      {
+        "name": "Baseline B (strings loop)",
+        "tool_invoked_rate": {
+          "rate": 0.2667,
+          "ci_low": 0.2,
+          "ci_high": 0.34,
+          "n": 150,
+          "low_sample_size": false
+        },
+        "clean_terminal_payload_rate": {
+          "rate": 0.06,
+          "ci_low": 0.0267,
+          "ci_high": 0.1,
+          "n": 150,
+          "low_sample_size": false
+        },
+        "exact_or_equiv_chain_rate": {
+          "rate": 0.0667,
+          "ci_low": 0.0333,
+          "ci_high": 0.1067,
+          "n": 150,
+          "low_sample_size": false
+        }
+      },
+      {
+        "name": "Baseline B (xor loop)",
+        "tool_invoked_rate": {
+          "rate": 0.1267,
+          "ci_low": 0.0733,
+          "ci_high": 0.18,
+          "n": 150,
+          "low_sample_size": false
+        },
+        "clean_terminal_payload_rate": {
+          "rate": 0.04,
+          "ci_low": 0.0133,
+          "ci_high": 0.0733,
+          "n": 150,
+          "low_sample_size": false
+        },
+        "exact_or_equiv_chain_rate": {
+          "rate": 0.04,
+          "ci_low": 0.0133,
+          "ci_high": 0.0733,
+          "n": 150,
+          "low_sample_size": false
+        }
+      }
+    ]
+  },
+  "ablations": [
+    {
+      "ablation": "full_config (baseline)",
+      "status": "measured",
+      "clean_terminal_payload_rate": 0.8833,
+      "delta_clean_payload": 0.0,
+      "tool_invoked_rate": 0.9833,
+      "delta_tool_invoked": 0.0,
+      "detection_tpr": 0.6833,
+      "delta_tpr": 0.0,
+      "fpr_benign_decoy": 0.0,
+      "delta_fpr_decoy": 0.0
+    },
+    {
+      "ablation": "no_beam_search (beam_width=1)",
+      "status": "measured",
+      "clean_terminal_payload_rate": 0.8,
+      "delta_clean_payload": -0.0833,
+      "tool_invoked_rate": 0.9833,
+      "delta_tool_invoked": 0.0,
+      "detection_tpr": 0.6833,
+      "delta_tpr": 0.0,
+      "fpr_benign_decoy": 0.0,
+      "delta_fpr_decoy": 0.0
+    },
+    {
+      "ablation": "shallow_depth_limit (max_depth=3)",
+      "status": "measured",
+      "clean_terminal_payload_rate": 0.5833,
+      "delta_clean_payload": -0.3,
+      "tool_invoked_rate": 0.9833,
+      "delta_tool_invoked": 0.0,
+      "detection_tpr": 0.6833,
+      "delta_tpr": 0.0,
+      "fpr_benign_decoy": 0.0,
+      "delta_fpr_decoy": 0.0
+    },
+    {
+      "ablation": "tiny_time_budget (max_time_sec=0.02)",
+      "status": "measured",
+      "clean_terminal_payload_rate": 0.5,
+      "delta_clean_payload": -0.3833,
+      "tool_invoked_rate": 0.7167,
+      "delta_tool_invoked": -0.2666,
+      "detection_tpr": 0.6833,
+      "delta_tpr": 0.0,
+      "fpr_benign_decoy": 0.0,
+      "delta_fpr_decoy": 0.0
+    },
+    {
+      "ablation": "decoy_mitigation_off (decoy_max_score=100)",
+      "status": "measured",
+      "clean_terminal_payload_rate": 0.8833,
+      "delta_clean_payload": 0.0,
+      "tool_invoked_rate": 0.9833,
+      "delta_tool_invoked": 0.0,
+      "detection_tpr": 0.6833,
+      "delta_tpr": 0.0,
+      "fpr_benign_decoy": 0.0,
+      "delta_fpr_decoy": 0.0
+    },
+    {
+      "ablation": "lab_mode_off (reserved indicators=0 pts)",
+      "status": "measured",
+      "clean_terminal_payload_rate": 0.8833,
+      "delta_clean_payload": 0.0,
+      "tool_invoked_rate": 0.9833,
+      "delta_tool_invoked": 0.0,
+      "detection_tpr": 0.4,
+      "delta_tpr": -0.2833,
+      "fpr_benign_decoy": 0.0,
+      "delta_fpr_decoy": 0.0
+    },
+    {
+      "ablation": "no_loop_protection",
+      "status": "needs engine hook",
+      "clean_terminal_payload_rate": null,
+      "delta_clean_payload": null,
+      "tool_invoked_rate": null,
+      "delta_tool_invoked": null,
+      "detection_tpr": null,
+      "delta_tpr": null,
+      "fpr_benign_decoy": null,
+      "delta_fpr_decoy": null
+    },
+    {
+      "ablation": "readability_gain_penalty_off",
+      "status": "needs engine hook",
+      "clean_terminal_payload_rate": null,
+      "delta_clean_payload": null,
+      "tool_invoked_rate": null,
+      "delta_tool_invoked": null,
+      "detection_tpr": null,
+      "delta_tpr": null,
+      "fpr_benign_decoy": null,
+      "delta_fpr_decoy": null
+    },
+    {
+      "ablation": "no_re_detection_per_layer",
+      "status": "needs engine hook",
+      "clean_terminal_payload_rate": null,
+      "delta_clean_payload": null,
+      "tool_invoked_rate": null,
+      "delta_tool_invoked": null,
+      "detection_tpr": null,
+      "delta_tpr": null,
+      "fpr_benign_decoy": null,
+      "delta_fpr_decoy": null
+    }
+  ],
+  "mutations": [
+    {
+      "mutation": "extra_whitespace",
+      "tested_n": 119,
+      "retained_count": 119,
+      "retention_rate": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "low_sample_size": false
+    },
+    {
+      "mutation": "crlf_line_endings",
+      "tested_n": 119,
+      "retained_count": 119,
+      "retention_rate": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "low_sample_size": false
+    },
+    {
+      "mutation": "wrapped_base64_76",
+      "tested_n": 73,
+      "retained_count": 29,
+      "retention_rate": 0.3973,
+      "ci_low": 0.2877,
+      "ci_high": 0.5068,
+      "low_sample_size": false
+    },
+    {
+      "mutation": "ps_keyword_case",
+      "tested_n": 58,
+      "retained_count": 58,
+      "retention_rate": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "low_sample_size": false
+    },
+    {
+      "mutation": "inserted_comments",
+      "tested_n": 119,
+      "retained_count": 118,
+      "retention_rate": 0.9916,
+      "ci_low": 0.9748,
+      "ci_high": 1.0,
+      "low_sample_size": false
+    },
+    {
+      "mutation": "utf8_bom",
+      "tested_n": 119,
+      "retained_count": 119,
+      "retention_rate": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "low_sample_size": false
+    }
+  ],
+  "sweep": {
+    "evaluated_on": "dev (seed=42)",
+    "current_defaults": {
+      "safe_max_score": 24,
+      "suspicious_max_score": 54
+    },
+    "proposed": {
+      "safe_max_score": 24,
+      "suspicious_max_score": 54
+    },
+    "differs_from_defaults": false,
+    "applied": false,
+    "justification": "Threshold >= 25 achieves 68.3% DEV recall with 0.0% benign & decoy FPR (precision 100.0%). Not auto-applied; awaiting user approval.",
+    "pr_curve": [
+      {
+        "threshold": 5,
+        "precision": 0.9231,
+        "recall": 1.0,
+        "fpr": 0.25,
+        "fpr_benign": 0.3333,
+        "fpr_decoy": 0.125,
+        "f1": 0.96
+      },
+      {
+        "threshold": 10,
+        "precision": 0.9365,
+        "recall": 0.9833,
+        "fpr": 0.2,
+        "fpr_benign": 0.25,
+        "fpr_decoy": 0.125,
+        "f1": 0.9593
+      },
+      {
+        "threshold": 15,
+        "precision": 0.9643,
+        "recall": 0.9,
+        "fpr": 0.1,
+        "fpr_benign": 0.0833,
+        "fpr_decoy": 0.125,
+        "f1": 0.931
+      },
+      {
+        "threshold": 20,
+        "precision": 0.9815,
+        "recall": 0.8833,
+        "fpr": 0.05,
+        "fpr_benign": 0.0,
+        "fpr_decoy": 0.125,
+        "f1": 0.9298
+      },
+      {
+        "threshold": 25,
+        "precision": 1.0,
+        "recall": 0.6833,
+        "fpr": 0.0,
+        "fpr_benign": 0.0,
+        "fpr_decoy": 0.0,
+        "f1": 0.8119
+      },
+      {
+        "threshold": 30,
+        "precision": 1.0,
+        "recall": 0.5667,
+        "fpr": 0.0,
+        "fpr_benign": 0.0,
+        "fpr_decoy": 0.0,
+        "f1": 0.7234
+      },
+      {
+        "threshold": 35,
+        "precision": 1.0,
+        "recall": 0.4167,
+        "fpr": 0.0,
+        "fpr_benign": 0.0,
+        "fpr_decoy": 0.0,
+        "f1": 0.5882
+      },
+      {
+        "threshold": 40,
+        "precision": 1.0,
+        "recall": 0.2667,
+        "fpr": 0.0,
+        "fpr_benign": 0.0,
+        "fpr_decoy": 0.0,
+        "f1": 0.4211
+      },
+      {
+        "threshold": 45,
+        "precision": 1.0,
+        "recall": 0.15,
+        "fpr": 0.0,
+        "fpr_benign": 0.0,
+        "fpr_decoy": 0.0,
+        "f1": 0.2609
+      },
+      {
+        "threshold": 50,
+        "precision": 1.0,
+        "recall": 0.0833,
+        "fpr": 0.0,
+        "fpr_benign": 0.0,
+        "fpr_decoy": 0.0,
+        "f1": 0.1538
+      },
+      {
+        "threshold": 55,
+        "precision": 1.0,
+        "recall": 0.0167,
+        "fpr": 0.0,
+        "fpr_benign": 0.0,
+        "fpr_decoy": 0.0,
+        "f1": 0.0328
+      },
+      {
+        "threshold": 60,
+        "precision": 1.0,
+        "recall": 0.0,
+        "fpr": 0.0,
+        "fpr_benign": 0.0,
+        "fpr_decoy": 0.0,
+        "f1": 0.0
+      },
+      {
+        "threshold": 65,
+        "precision": 1.0,
+        "recall": 0.0,
+        "fpr": 0.0,
+        "fpr_benign": 0.0,
+        "fpr_decoy": 0.0,
+        "f1": 0.0
+      },
+      {
+        "threshold": 70,
+        "precision": 1.0,
+        "recall": 0.0,
+        "fpr": 0.0,
+        "fpr_benign": 0.0,
+        "fpr_decoy": 0.0,
+        "f1": 0.0
+      },
+      {
+        "threshold": 75,
+        "precision": 1.0,
+        "recall": 0.0,
+        "fpr": 0.0,
+        "fpr_benign": 0.0,
+        "fpr_decoy": 0.0,
+        "f1": 0.0
+      },
+      {
+        "threshold": 80,
+        "precision": 1.0,
+        "recall": 0.0,
+        "fpr": 0.0,
+        "fpr_benign": 0.0,
+        "fpr_decoy": 0.0,
+        "f1": 0.0
+      },
+      {
+        "threshold": 85,
+        "precision": 1.0,
+        "recall": 0.0,
+        "fpr": 0.0,
+        "fpr_benign": 0.0,
+        "fpr_decoy": 0.0,
+        "f1": 0.0
+      },
+      {
+        "threshold": 90,
+        "precision": 1.0,
+        "recall": 0.0,
+        "fpr": 0.0,
+        "fpr_benign": 0.0,
+        "fpr_decoy": 0.0,
+        "f1": 0.0
+      },
+      {
+        "threshold": 95,
+        "precision": 1.0,
+        "recall": 0.0,
+        "fpr": 0.0,
+        "fpr_benign": 0.0,
+        "fpr_decoy": 0.0,
+        "f1": 0.0
+      }
+    ]
+  },
+  "taxonomy": {
+    "total_malicious_like": 150,
+    "total_issues": 78,
+    "table": [
+      {
+        "cause": "MISSING_DECODER",
+        "count": 0,
+        "top_sample_ids": []
+      },
+      {
+        "cause": "DECODER_MISS",
+        "count": 1,
+        "top_sample_ids": [
+          "tmal_001"
+        ]
+      },
+      {
+        "cause": "WRONG_BEAM_CHOICE",
+        "count": 2,
+        "top_sample_ids": [
+          "tmal_113",
+          "tmal_135"
+        ]
+      },
+      {
+        "cause": "READABILITY_MISJUDGED",
+        "count": 28,
+        "top_sample_ids": [
+          "tmal_006",
+          "tmal_008",
+          "tmal_010",
+          "tmal_011",
+          "tmal_019",
+          "tmal_034",
+          "tmal_063",
+          "tmal_066",
+          "tmal_069",
+          "tmal_074"
+        ]
+      },
+      {
+        "cause": "BUDGET_OR_DEPTH",
+        "count": 0,
+        "top_sample_ids": []
+      },
+      {
+        "cause": "SCORING_MISS",
+        "count": 47,
+        "top_sample_ids": [
+          "tmal_002",
+          "tmal_004",
+          "tmal_007",
+          "tmal_009",
+          "tmal_013",
+          "tmal_015",
+          "tmal_023",
+          "tmal_030",
+          "tmal_032",
+          "tmal_033"
+        ]
+      },
+      {
+        "cause": "UNKNOWN",
+        "count": 0,
+        "top_sample_ids": []
+      }
+    ],
+    "examples_by_cause": {
+      "DECODER_MISS": [
+        {
+          "sample_id": "tmal_001",
+          "difficulty": "hard",
+          "expected": [
+            "hex",
+            "deflate",
+            "gzip",
+            "string_split"
+          ],
+          "discovered": [],
+          "stop_reason": "NO_APPLICABLE_DECODER",
+          "verdict": "SAFE",
+          "score": 6
+        }
+      ],
+      "WRONG_BEAM_CHOICE": [
+        {
+          "sample_id": "tmal_113",
+          "difficulty": "hard",
+          "expected": [
+            "xor",
+            "string_split",
+            "powershell_encoded"
+          ],
+          "discovered": [
+            "hex"
+          ],
+          "stop_reason": "NO_APPLICABLE_DECODER",
+          "verdict": "SUSPICIOUS",
+          "score": 23
+        },
+        {
+          "sample_id": "tmal_135",
+          "difficulty": "hard",
+          "expected": [
+            "string_reverse",
+            "xor",
+            "deflate",
+            "string_split"
+          ],
+          "discovered": [
+            "string_reverse"
+          ],
+          "stop_reason": "NO_APPLICABLE_DECODER",
+          "verdict": "SAFE",
+          "score": 14
+        }
+      ],
+      "READABILITY_MISJUDGED": [
+        {
+          "sample_id": "tmal_006",
+          "difficulty": "hard",
+          "expected": [
+            "charcodes",
+            "hex",
+            "string_split",
+            "xor"
+          ],
+          "discovered": [
+            "charcodes",
+            "hex"
+          ],
+          "stop_reason": "NO_IMPROVEMENT",
+          "verdict": "SUSPICIOUS",
+          "score": 37
+        },
+        {
+          "sample_id": "tmal_008",
+          "difficulty": "hard",
+          "expected": [
+            "hex",
+            "string_reverse",
+            "gzip",
+            "base64"
+          ],
+          "discovered": [
+            "hex",
+            "string_reverse"
+          ],
+          "stop_reason": "NO_IMPROVEMENT",
+          "verdict": "SUSPICIOUS",
+          "score": 43
+        },
+        {
+          "sample_id": "tmal_010",
+          "difficulty": "hard",
+          "expected": [
+            "hex",
+            "string_split",
+            "powershell_encoded"
+          ],
+          "discovered": [
+            "hex",
+            "string_split"
+          ],
+          "stop_reason": "NO_IMPROVEMENT",
+          "verdict": "FLAGGED",
+          "score": 55
+        },
+        {
+          "sample_id": "tmal_011",
+          "difficulty": "hard",
+          "expected": [
+            "string_split",
+            "deflate",
+            "powershell_encoded"
+          ],
+          "discovered": [
+            "string_split"
+          ],
+          "stop_reason": "TERMINAL_PAYLOAD",
+          "verdict": "SAFE",
+          "score": 18
+        },
+        {
+          "sample_id": "tmal_019",
+          "difficulty": "medium",
+          "expected": [
+            "base64",
+            "charcodes",
+            "powershell_encoded"
+          ],
+          "discovered": [
+            "base64",
+            "charcodes",
+            "powershell_encoded"
+          ],
+          "stop_reason": "NO_IMPROVEMENT",
+          "verdict": "FLAGGED",
+          "score": 61
+        },
+        {
+          "sample_id": "tmal_034",
+          "difficulty": "hard",
+          "expected": [
+            "deflate",
+            "hex",
+            "url",
+            "string_split"
+          ],
+          "discovered": [
+            "deflate",
+            "hex",
+            "url"
+          ],
+          "stop_reason": "NO_IMPROVEMENT",
+          "verdict": "SUSPICIOUS",
+          "score": 51
+        },
+        {
+          "sample_id": "tmal_063",
+          "difficulty": "hard",
+          "expected": [
+            "charcodes",
+            "string_split",
+            "hex",
+            "string_reverse"
+          ],
+          "discovered": [
+            "charcodes",
+            "string_split"
+          ],
+          "stop_reason": "TERMINAL_PAYLOAD",
+          "verdict": "SAFE",
+          "score": 22
+        },
+        {
+          "sample_id": "tmal_066",
+          "difficulty": "medium",
+          "expected": [
+            "deflate",
+            "charcodes",
+            "base64"
+          ],
+          "discovered": [
+            "deflate",
+            "charcodes",
+            "base64"
+          ],
+          "stop_reason": "NO_IMPROVEMENT",
+          "verdict": "FLAGGED",
+          "score": 61
+        },
+        {
+          "sample_id": "tmal_069",
+          "difficulty": "hard",
+          "expected": [
+            "string_reverse",
+            "hex",
+            "string_split",
+            "base64"
+          ],
+          "discovered": [
+            "string_reverse",
+            "hex",
+            "string_split"
+          ],
+          "stop_reason": "TERMINAL_PAYLOAD",
+          "verdict": "SUSPICIOUS",
+          "score": 48
+        },
+        {
+          "sample_id": "tmal_074",
+          "difficulty": "medium",
+          "expected": [
+            "string_reverse",
+            "charcodes",
+            "url"
+          ],
+          "discovered": [
+            "string_reverse",
+            "charcodes",
+            "url"
+          ],
+          "stop_reason": "NO_IMPROVEMENT",
+          "verdict": "FLAGGED",
+          "score": 57
+        }
+      ],
+      "SCORING_MISS": [
+        {
+          "sample_id": "tmal_002",
+          "difficulty": "easy",
+          "expected": [
+            "gzip"
+          ],
+          "discovered": [
+            "gzip"
+          ],
+          "stop_reason": "TERMINAL_PAYLOAD",
+          "verdict": "SAFE",
+          "score": 20
+        },
+        {
+          "sample_id": "tmal_004",
+          "difficulty": "easy",
+          "expected": [
+            "hex"
+          ],
+          "discovered": [
+            "hex"
+          ],
+          "stop_reason": "TERMINAL_PAYLOAD",
+          "verdict": "SAFE",
+          "score": 20
+        },
+        {
+          "sample_id": "tmal_007",
+          "difficulty": "easy",
+          "expected": [
+            "string_split"
+          ],
+          "discovered": [
+            "string_split"
+          ],
+          "stop_reason": "TERMINAL_PAYLOAD",
+          "verdict": "SAFE",
+          "score": 20
+        },
+        {
+          "sample_id": "tmal_009",
+          "difficulty": "easy",
+          "expected": [
+            "xor"
+          ],
+          "discovered": [
+            "xor"
+          ],
+          "stop_reason": "TERMINAL_PAYLOAD",
+          "verdict": "SAFE",
+          "score": 18
+        },
+        {
+          "sample_id": "tmal_013",
+          "difficulty": "easy",
+          "expected": [
+            "deflate"
+          ],
+          "discovered": [
+            "deflate"
+          ],
+          "stop_reason": "TERMINAL_PAYLOAD",
+          "verdict": "SAFE",
+          "score": 20
+        },
+        {
+          "sample_id": "tmal_015",
+          "difficulty": "easy",
+          "expected": [
+            "charcodes"
+          ],
+          "discovered": [
+            "charcodes"
+          ],
+          "stop_reason": "TERMINAL_PAYLOAD",
+          "verdict": "SAFE",
+          "score": 18
+        },
+        {
+          "sample_id": "tmal_023",
+          "difficulty": "easy",
+          "expected": [
+            "deflate"
+          ],
+          "discovered": [
+            "deflate"
+          ],
+          "stop_reason": "TERMINAL_PAYLOAD",
+          "verdict": "SAFE",
+          "score": 20
+        },
+        {
+          "sample_id": "tmal_030",
+          "difficulty": "medium",
+          "expected": [
+            "string_reverse",
+            "charcodes"
+          ],
+          "discovered": [
+            "string_reverse",
+            "charcodes"
+          ],
+          "stop_reason": "TERMINAL_PAYLOAD",
+          "verdict": "SAFE",
+          "score": 22
+        },
+        {
+          "sample_id": "tmal_032",
+          "difficulty": "easy",
+          "expected": [
+            "gzip"
+          ],
+          "discovered": [
+            "gzip"
+          ],
+          "stop_reason": "TERMINAL_PAYLOAD",
+          "verdict": "SAFE",
+          "score": 20
+        },
+        {
+          "sample_id": "tmal_033",
+          "difficulty": "medium",
+          "expected": [
+            "xor",
+            "charcodes"
+          ],
+          "discovered": [
+            "xor",
+            "charcodes"
+          ],
+          "stop_reason": "TERMINAL_PAYLOAD",
+          "verdict": "SAFE",
+          "score": 22
+        }
+      ]
+    }
+  }
+}

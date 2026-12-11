@@ -1,0 +1,157 @@
+{
+  "misclassified_count": 19,
+  "items": [
+    {
+      "sample_id": "mal_001",
+      "label": "malicious_like",
+      "difficulty": "easy",
+      "verdict": "SAFE",
+      "score": 14,
+      "stop_reason": "TERMINAL_PAYLOAD"
+    },
+    {
+      "sample_id": "mal_004",
+      "label": "malicious_like",
+      "difficulty": "easy",
+      "verdict": "SAFE",
+      "score": 18,
+      "stop_reason": "TERMINAL_PAYLOAD"
+    },
+    {
+      "sample_id": "mal_007",
+      "label": "malicious_like",
+      "difficulty": "easy",
+      "verdict": "SAFE",
+      "score": 20,
+      "stop_reason": "TERMINAL_PAYLOAD"
+    },
+    {
+      "sample_id": "mal_008",
+      "label": "malicious_like",
+      "difficulty": "easy",
+      "verdict": "SAFE",
+      "score": 20,
+      "stop_reason": "TERMINAL_PAYLOAD"
+    },
+    {
+      "sample_id": "mal_011",
+      "label": "malicious_like",
+      "difficulty": "easy",
+      "verdict": "SAFE",
+      "score": 14,
+      "stop_reason": "TERMINAL_PAYLOAD"
+    },
+    {
+      "sample_id": "mal_012",
+      "label": "malicious_like",
+      "difficulty": "easy",
+      "verdict": "SAFE",
+      "score": 20,
+      "stop_reason": "TERMINAL_PAYLOAD"
+    },
+    {
+      "sample_id": "mal_015",
+      "label": "malicious_like",
+      "difficulty": "easy",
+      "verdict": "SAFE",
+      "score": 24,
+      "stop_reason": "TERMINAL_PAYLOAD"
+    },
+    {
+      "sample_id": "mal_016",
+      "label": "malicious_like",
+      "difficulty": "easy",
+      "verdict": "SAFE",
+      "score": 20,
+      "stop_reason": "TERMINAL_PAYLOAD"
+    },
+    {
+      "sample_id": "mal_017",
+      "label": "malicious_like",
+      "difficulty": "easy",
+      "verdict": "SAFE",
+      "score": 20,
+      "stop_reason": "TERMINAL_PAYLOAD"
+    },
+    {
+      "sample_id": "mal_018",
+      "label": "malicious_like",
+      "difficulty": "easy",
+      "verdict": "SAFE",
+      "score": 24,
+      "stop_reason": "TERMINAL_PAYLOAD"
+    },
+    {
+      "sample_id": "mal_019",
+      "label": "malicious_like",
+      "difficulty": "easy",
+      "verdict": "SAFE",
+      "score": 14,
+      "stop_reason": "TERMINAL_PAYLOAD"
+    },
+    {
+      "sample_id": "mal_020",
+      "label": "malicious_like",
+      "difficulty": "easy",
+      "verdict": "SAFE",
+      "score": 8,
+      "stop_reason": "TERMINAL_PAYLOAD"
+    },
+    {
+      "sample_id": "mal_024",
+      "label": "malicious_like",
+      "difficulty": "medium",
+      "verdict": "SAFE",
+      "score": 22,
+      "stop_reason": "TERMINAL_PAYLOAD"
+    },
+    {
+      "sample_id": "mal_030",
+      "label": "malicious_like",
+      "difficulty": "medium",
+      "verdict": "SAFE",
+      "score": 22,
+      "stop_reason": "TERMINAL_PAYLOAD"
+    },
+    {
+      "sample_id": "mal_032",
+      "label": "malicious_like",
+      "difficulty": "medium",
+      "verdict": "SAFE",
+      "score": 22,
+      "stop_reason": "TERMINAL_PAYLOAD"
+    },
+    {
+      "sample_id": "mal_037",
+      "label": "malicious_like",
+      "difficulty": "medium",
+      "verdict": "SAFE",
+      "score": 24,
+      "stop_reason": "TERMINAL_PAYLOAD"
+    },
+    {
+      "sample_id": "mal_039",
+      "label": "malicious_like",
+      "difficulty": "medium",
+      "verdict": "SAFE",
+      "score": 22,
+      "stop_reason": "TERMINAL_PAYLOAD"
+    },
+    {
+      "sample_id": "mal_053",
+      "label": "malicious_like",
+      "difficulty": "hard",
+      "verdict": "SAFE",
+      "score": 14,
+      "stop_reason": "NO_APPLICABLE_DECODER"
+    },
+    {
+      "sample_id": "mal_059",
+      "label": "malicious_like",
+      "difficulty": "hard",
+      "verdict": "SAFE",
+      "score": 14,
+      "stop_reason": "TERMINAL_PAYLOAD"
+    }
+  ]
+}

@@ -1,0 +1,2419 @@
+{
+  "meta": {
+    "seed": 42,
+    "generator_version": "1.0.0",
+    "layer_order": "inner_to_outer",
+    "counts": {
+      "total": 80,
+      "by_label": {
+        "benign": 12,
+        "benign_decoy": 8,
+        "malicious_like": 60
+      },
+      "by_difficulty": {
+        "easy": 20,
+        "hard": 15,
+        "medium": 25,
+        "none": 20
+      },
+      "by_language": {
+        "javascript": 40,
+        "powershell": 40
+      },
+      "cross_language": 12
+    }
+  },
+  "samples": [
+    {
+      "sample_id": "mal_001",
+      "file_path": "malicious_like/mal_001_easy_ps.ps1",
+      "sha256": "408ef08671d4d7bd47bf8cdb0adc0906c4aeda636eaca28488ef9e9b19dbc98e",
+      "language": "powershell",
+      "label": "malicious_like",
+      "difficulty": "easy",
+      "layer_chain": [
+        {
+          "name": "base64",
+          "language": "powershell",
+          "params": {
+            "var_name": "encodedPayload"
+          }
+        }
+      ],
+      "original_payload_id": "ps_payload_10",
+      "planted_indicators": [
+        "example.com",
+        "inventory"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_002",
+      "file_path": "malicious_like/mal_002_easy_js.js",
+      "sha256": "de3f85a04915fb1b6d8212de6942bd6e99d0f579fa87540d8d5ed3257aded9eb",
+      "language": "javascript",
+      "label": "malicious_like",
+      "difficulty": "easy",
+      "layer_chain": [
+        {
+          "name": "gzip_base64",
+          "language": "javascript",
+          "params": {
+            "var_name": "gzipPayload"
+          }
+        }
+      ],
+      "original_payload_id": "js_payload_04",
+      "planted_indicators": [
+        "https://example.com/static/manifest.json",
+        "example.com",
+        "198.51.100.42"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_003",
+      "file_path": "malicious_like/mal_003_easy_ps.ps1",
+      "sha256": "aa94a935bd09356aac7cb045ec8b2f8a39c6b9b3533d4f1544a036b9b3bc5498",
+      "language": "powershell",
+      "label": "malicious_like",
+      "difficulty": "easy",
+      "layer_chain": [
+        {
+          "name": "deflate_base64",
+          "language": "powershell",
+          "params": {
+            "var_name": "deflatePayload"
+          }
+        }
+      ],
+      "original_payload_id": "ps_payload_12",
+      "planted_indicators": [
+        "example.com",
+        "staging"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_004",
+      "file_path": "malicious_like/mal_004_easy_js.js",
+      "sha256": "11a31bf7f356b263fd7eaea3dbc35ec7122746d4d762ecea2b16420451e823c6",
+      "language": "javascript",
+      "label": "malicious_like",
+      "difficulty": "easy",
+      "layer_chain": [
+        {
+          "name": "hex",
+          "language": "javascript",
+          "params": {
+            "var_name": "hexBuffer"
+          }
+        }
+      ],
+      "original_payload_id": "js_payload_02",
+      "planted_indicators": [
+        "example.org",
+        "health"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_005",
+      "file_path": "malicious_like/mal_005_easy_js.js",
+      "sha256": "f37642173ef908c9ee7d8d9a0c84c19f02725d03acd06e696c69584006b3b914",
+      "language": "javascript",
+      "label": "malicious_like",
+      "difficulty": "easy",
+      "layer_chain": [
+        {
+          "name": "url",
+          "language": "javascript",
+          "params": {
+            "var_name": "urlEncoded"
+          }
+        }
+      ],
+      "original_payload_id": "js_payload_01",
+      "planted_indicators": [
+        "http://example.com/update",
+        "example.com",
+        "update"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_006",
+      "file_path": "malicious_like/mal_006_easy_ps.ps1",
+      "sha256": "991a4e30f3e857d25a1a55847d8885d81bf0318210b7ae40ab421fdf929c8fbf",
+      "language": "powershell",
+      "label": "malicious_like",
+      "difficulty": "easy",
+      "layer_chain": [
+        {
+          "name": "char_code",
+          "language": "powershell",
+          "params": {
+            "var_name": "rebuiltText"
+          }
+        }
+      ],
+      "original_payload_id": "ps_payload_11",
+      "planted_indicators": [
+        "192.0.2.44",
+        "https://example.org/backup",
+        "example.org"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_007",
+      "file_path": "malicious_like/mal_007_easy_ps.ps1",
+      "sha256": "cb73b3940996868295497540d712c24876df9ffa73b17b9c246fd39c00fb7221",
+      "language": "powershell",
+      "label": "malicious_like",
+      "difficulty": "easy",
+      "layer_chain": [
+        {
+          "name": "string_split",
+          "language": "powershell",
+          "params": {
+            "var_name": "assembledText",
+            "chunk_size": 10,
+            "chunk_count": 14
+          }
+        }
+      ],
+      "original_payload_id": "ps_payload_04",
+      "planted_indicators": [
+        "https://example.org/status/check",
+        "example.org"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_008",
+      "file_path": "malicious_like/mal_008_easy_ps.ps1",
+      "sha256": "f5596965e83b85c38c02cc82d609fb8ef3fec91e83bdedafcf661c576d28200a",
+      "language": "powershell",
+      "label": "malicious_like",
+      "difficulty": "easy",
+      "layer_chain": [
+        {
+          "name": "string_reverse",
+          "language": "powershell",
+          "params": {
+            "var_name": "reversedPayload"
+          }
+        }
+      ],
+      "original_payload_id": "ps_payload_02",
+      "planted_indicators": [
+        "example.org",
+        "192.0.2.14"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_009",
+      "file_path": "malicious_like/mal_009_easy_js.js",
+      "sha256": "06eb2bb6cf8f02d06fae1b714a364e4981e1e9d2359c0c46462c58c9cda1f6f8",
+      "language": "javascript",
+      "label": "malicious_like",
+      "difficulty": "easy",
+      "layer_chain": [
+        {
+          "name": "xor_hex",
+          "language": "javascript",
+          "params": {
+            "var_name": "xorHexPayload",
+            "key": 238
+          }
+        }
+      ],
+      "original_payload_id": "js_payload_04",
+      "planted_indicators": [
+        "https://example.com/static/manifest.json",
+        "example.com",
+        "198.51.100.42"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_010",
+      "file_path": "malicious_like/mal_010_easy_ps.ps1",
+      "sha256": "c4a8f2fc90e821cc4bdd7c1cd6ac445c6f3764efa1c9cc919f51e68547e6eafc",
+      "language": "powershell",
+      "label": "malicious_like",
+      "difficulty": "easy",
+      "layer_chain": [
+        {
+          "name": "ps_encoded_command",
+          "language": "powershell",
+          "params": {
+            "var_name": "psCommandLine"
+          }
+        }
+      ],
+      "original_payload_id": "ps_payload_02",
+      "planted_indicators": [
+        "example.org",
+        "192.0.2.14"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_011",
+      "file_path": "malicious_like/mal_011_easy_ps.ps1",
+      "sha256": "55448ca7d8f60371c029d829496bb5a3d76cecccf5a804c1b91b67d74a1a69f1",
+      "language": "powershell",
+      "label": "malicious_like",
+      "difficulty": "easy",
+      "layer_chain": [
+        {
+          "name": "base64",
+          "language": "powershell",
+          "params": {
+            "var_name": "encodedPayload"
+          }
+        }
+      ],
+      "original_payload_id": "ps_payload_07",
+      "planted_indicators": [
+        "http://example.com/changelog",
+        "example.com"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_012",
+      "file_path": "malicious_like/mal_012_easy_ps.ps1",
+      "sha256": "b93b406c4bfd105f954979780292dbe7e95aeb7e363a51487e4ea3a8ba88bc69",
+      "language": "powershell",
+      "label": "malicious_like",
+      "difficulty": "easy",
+      "layer_chain": [
+        {
+          "name": "gzip_base64",
+          "language": "powershell",
+          "params": {
+            "var_name": "gzipPayload"
+          }
+        }
+      ],
+      "original_payload_id": "ps_payload_05",
+      "planted_indicators": [
+        "example.com",
+        "port:443"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_013",
+      "file_path": "malicious_like/mal_013_easy_js.js",
+      "sha256": "04c32582f6b15af1c7405ad3e10256237bf53e241bc64cbc3987b930221dacb7",
+      "language": "javascript",
+      "label": "malicious_like",
+      "difficulty": "easy",
+      "layer_chain": [
+        {
+          "name": "hex",
+          "language": "javascript",
+          "params": {
+            "var_name": "hexBuffer"
+          }
+        }
+      ],
+      "original_payload_id": "js_payload_08",
+      "planted_indicators": [
+        "192.0.2.55",
+        "alpha",
+        "beta"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_014",
+      "file_path": "malicious_like/mal_014_easy_ps.ps1",
+      "sha256": "b1b3a983c1d27cdcf084f9fb538a856fc299ce0c2221284aab4cc87fe1639759",
+      "language": "powershell",
+      "label": "malicious_like",
+      "difficulty": "easy",
+      "layer_chain": [
+        {
+          "name": "hex",
+          "language": "powershell",
+          "params": {
+            "var_name": "hexBuffer"
+          }
+        }
+      ],
+      "original_payload_id": "ps_payload_11",
+      "planted_indicators": [
+        "192.0.2.44",
+        "https://example.org/backup",
+        "example.org"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_015",
+      "file_path": "malicious_like/mal_015_easy_js.js",
+      "sha256": "95d88146381c2f9810c182b9a4d5f5b307b3cd894748bd7466d6a39b080d16c5",
+      "language": "javascript",
+      "label": "malicious_like",
+      "difficulty": "easy",
+      "layer_chain": [
+        {
+          "name": "char_code",
+          "language": "javascript",
+          "params": {
+            "var_name": "rebuiltText"
+          }
+        }
+      ],
+      "original_payload_id": "js_payload_06",
+      "planted_indicators": [
+        "example.org",
+        "198.51.100.15"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_016",
+      "file_path": "malicious_like/mal_016_easy_ps.ps1",
+      "sha256": "b6355a77c698652b53b236c17099ea45a1e4d35ee1be84add95832f43967a0e0",
+      "language": "powershell",
+      "label": "malicious_like",
+      "difficulty": "easy",
+      "layer_chain": [
+        {
+          "name": "char_code",
+          "language": "powershell",
+          "params": {
+            "var_name": "rebuiltText"
+          }
+        }
+      ],
+      "original_payload_id": "ps_payload_03",
+      "planted_indicators": [
+        "192.0.2.11",
+        "198.51.100.22"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_017",
+      "file_path": "malicious_like/mal_017_easy_js.js",
+      "sha256": "a3b14d9a04b4d1763890423d9db56928dc0d82580e6a16e45268cfbd104a815d",
+      "language": "javascript",
+      "label": "malicious_like",
+      "difficulty": "easy",
+      "layer_chain": [
+        {
+          "name": "string_reverse",
+          "language": "javascript",
+          "params": {
+            "var_name": "reversedPayload"
+          }
+        }
+      ],
+      "original_payload_id": "js_payload_06",
+      "planted_indicators": [
+        "example.org",
+        "198.51.100.15"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_018",
+      "file_path": "malicious_like/mal_018_easy_js.js",
+      "sha256": "a9e496c94bd7e92ae8c57af656ec9fb49ed0f77763cd5d03130ef6002d8a013e",
+      "language": "javascript",
+      "label": "malicious_like",
+      "difficulty": "easy",
+      "layer_chain": [
+        {
+          "name": "xor_hex",
+          "language": "javascript",
+          "params": {
+            "var_name": "xorHexPayload",
+            "key": 70
+          }
+        }
+      ],
+      "original_payload_id": "js_payload_06",
+      "planted_indicators": [
+        "example.org",
+        "198.51.100.15"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_019",
+      "file_path": "malicious_like/mal_019_easy_js.js",
+      "sha256": "2a4758598de7128ff68641ca7c4cf690d91845f7bd14651c725c36f1b916a822",
+      "language": "javascript",
+      "label": "malicious_like",
+      "difficulty": "easy",
+      "layer_chain": [
+        {
+          "name": "base64",
+          "language": "javascript",
+          "params": {
+            "var_name": "encodedPayload"
+          }
+        }
+      ],
+      "original_payload_id": "js_payload_11",
+      "planted_indicators": [
+        "198.51.100.88",
+        "eu-demo"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_020",
+      "file_path": "malicious_like/mal_020_easy_js.js",
+      "sha256": "f6f73fdd4eb60457a4509855ce1df3cf22c165508c6bc1513e499c17d73f169f",
+      "language": "javascript",
+      "label": "malicious_like",
+      "difficulty": "easy",
+      "layer_chain": [
+        {
+          "name": "gzip_base64",
+          "language": "javascript",
+          "params": {
+            "var_name": "gzipPayload"
+          }
+        }
+      ],
+      "original_payload_id": "js_payload_05",
+      "planted_indicators": [
+        "Release Demo Build"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_021",
+      "file_path": "malicious_like/mal_021_medium_js.js",
+      "sha256": "fbfec9560656344e8b5ea94ae5a40cab297c06ef2281e6fe6852d47a1320f86c",
+      "language": "javascript",
+      "label": "malicious_like",
+      "difficulty": "medium",
+      "layer_chain": [
+        {
+          "name": "deflate_base64",
+          "language": "javascript",
+          "params": {
+            "var_name": "deflatePayload"
+          }
+        },
+        {
+          "name": "hex",
+          "language": "javascript",
+          "params": {
+            "var_name": "hexBuffer"
+          }
+        }
+      ],
+      "original_payload_id": "js_payload_03",
+      "planted_indicators": [
+        "192.0.2.10",
+        "192.0.2.20",
+        "192.0.2.30",
+        "Telemetry"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_022",
+      "file_path": "malicious_like/mal_022_medium_js.js",
+      "sha256": "95de70018c9d00cb826529d89e847adbc8fb928275ae2a383f254fc4943ccdf4",
+      "language": "javascript",
+      "label": "malicious_like",
+      "difficulty": "medium",
+      "layer_chain": [
+        {
+          "name": "string_split",
+          "language": "javascript",
+          "params": {
+            "var_name": "assembledText",
+            "chunk_size": 14,
+            "chunk_count": 8
+          }
+        },
+        {
+          "name": "url",
+          "language": "javascript",
+          "params": {
+            "var_name": "urlEncoded"
+          }
+        },
+        {
+          "name": "char_code",
+          "language": "javascript",
+          "params": {
+            "var_name": "rebuiltText"
+          }
+        }
+      ],
+      "original_payload_id": "js_payload_12",
+      "planted_indicators": [
+        "http://example.com/ping",
+        "example.com",
+        "DeScrypt"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_023",
+      "file_path": "malicious_like/mal_023_medium_js.js",
+      "sha256": "183b8889d0e7c7dde3cf4a1b024366a9ffd2d3ac2e708ab7431c01ecbdc0d280",
+      "language": "javascript",
+      "label": "malicious_like",
+      "difficulty": "medium",
+      "layer_chain": [
+        {
+          "name": "char_code",
+          "language": "javascript",
+          "params": {
+            "var_name": "rebuiltText"
+          }
+        },
+        {
+          "name": "base64",
+          "language": "javascript",
+          "params": {
+            "var_name": "encodedPayload"
+          }
+        }
+      ],
+      "original_payload_id": "js_payload_04",
+      "planted_indicators": [
+        "https://example.com/static/manifest.json",
+        "example.com",
+        "198.51.100.42"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_024",
+      "file_path": "malicious_like/mal_024_medium_ps.ps1",
+      "sha256": "f761f11b5ac5d0cd51cfac87f256e485a9a21030c3dba3d2685197f107792cc9",
+      "language": "powershell",
+      "label": "malicious_like",
+      "difficulty": "medium",
+      "layer_chain": [
+        {
+          "name": "char_code",
+          "language": "powershell",
+          "params": {
+            "var_name": "rebuiltText"
+          }
+        },
+        {
+          "name": "string_split",
+          "language": "powershell",
+          "params": {
+            "var_name": "assembledText",
+            "chunk_size": 7,
+            "chunk_count": 97
+          }
+        }
+      ],
+      "original_payload_id": "ps_payload_05",
+      "planted_indicators": [
+        "example.com",
+        "port:443"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_025",
+      "file_path": "malicious_like/mal_025_medium_ps_xlang.ps1",
+      "sha256": "cbd2b89e736ab5e2c0c95e26935cd1ff54036e8b6129e2d72a26ec14b629b810",
+      "language": "powershell",
+      "label": "malicious_like",
+      "difficulty": "medium",
+      "layer_chain": [
+        {
+          "name": "string_split",
+          "language": "javascript",
+          "params": {
+            "var_name": "assembledText",
+            "chunk_size": 13,
+            "chunk_count": 12
+          }
+        },
+        {
+          "name": "hex",
+          "language": "powershell",
+          "params": {
+            "var_name": "hexBuffer"
+          }
+        }
+      ],
+      "original_payload_id": "js_payload_11",
+      "planted_indicators": [
+        "198.51.100.88",
+        "eu-demo"
+      ],
+      "cross_language": true,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_026",
+      "file_path": "malicious_like/mal_026_medium_ps.ps1",
+      "sha256": "3d4255576836fb971bd587ecad5e241a1a0d67429ea7185d5330b3961e603999",
+      "language": "powershell",
+      "label": "malicious_like",
+      "difficulty": "medium",
+      "layer_chain": [
+        {
+          "name": "string_reverse",
+          "language": "powershell",
+          "params": {
+            "var_name": "reversedPayload"
+          }
+        },
+        {
+          "name": "deflate_base64",
+          "language": "powershell",
+          "params": {
+            "var_name": "deflatePayload"
+          }
+        },
+        {
+          "name": "url",
+          "language": "powershell",
+          "params": {
+            "var_name": "urlEncoded"
+          }
+        }
+      ],
+      "original_payload_id": "ps_payload_03",
+      "planted_indicators": [
+        "192.0.2.11",
+        "198.51.100.22"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_027",
+      "file_path": "malicious_like/mal_027_medium_js_xlang.js",
+      "sha256": "ee06bf9f9ac4f19b0d526891b659ad14d3eee1c0f0f7b86693bbae7d85625918",
+      "language": "javascript",
+      "label": "malicious_like",
+      "difficulty": "medium",
+      "layer_chain": [
+        {
+          "name": "char_code",
+          "language": "powershell",
+          "params": {
+            "var_name": "rebuiltText"
+          }
+        },
+        {
+          "name": "string_reverse",
+          "language": "javascript",
+          "params": {
+            "var_name": "reversedPayload"
+          }
+        }
+      ],
+      "original_payload_id": "ps_payload_10",
+      "planted_indicators": [
+        "example.com",
+        "inventory"
+      ],
+      "cross_language": true,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_028",
+      "file_path": "malicious_like/mal_028_medium_ps.ps1",
+      "sha256": "8ff837b4f807da950922b4fb722ce76c6c45b64a023de915e5ca29dc38182815",
+      "language": "powershell",
+      "label": "malicious_like",
+      "difficulty": "medium",
+      "layer_chain": [
+        {
+          "name": "char_code",
+          "language": "powershell",
+          "params": {
+            "var_name": "rebuiltText"
+          }
+        },
+        {
+          "name": "hex",
+          "language": "powershell",
+          "params": {
+            "var_name": "hexBuffer"
+          }
+        },
+        {
+          "name": "deflate_base64",
+          "language": "powershell",
+          "params": {
+            "var_name": "deflatePayload"
+          }
+        }
+      ],
+      "original_payload_id": "ps_payload_09",
+      "planted_indicators": [
+        "198.51.100.5"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_029",
+      "file_path": "malicious_like/mal_029_medium_js.js",
+      "sha256": "082354266574c27edab10ba6799a208f45e54dc931247697f6229616a4fcb979",
+      "language": "javascript",
+      "label": "malicious_like",
+      "difficulty": "medium",
+      "layer_chain": [
+        {
+          "name": "gzip_base64",
+          "language": "javascript",
+          "params": {
+            "var_name": "gzipPayload"
+          }
+        },
+        {
+          "name": "base64",
+          "language": "javascript",
+          "params": {
+            "var_name": "encodedPayload"
+          }
+        },
+        {
+          "name": "string_split",
+          "language": "javascript",
+          "params": {
+            "var_name": "assembledText",
+            "chunk_size": 8,
+            "chunk_count": 72
+          }
+        }
+      ],
+      "original_payload_id": "js_payload_02",
+      "planted_indicators": [
+        "example.org",
+        "health"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_030",
+      "file_path": "malicious_like/mal_030_medium_js.js",
+      "sha256": "05777a95dd0710092dbf0642a1c10190f775da11bd6f736286849d5bdea7c84a",
+      "language": "javascript",
+      "label": "malicious_like",
+      "difficulty": "medium",
+      "layer_chain": [
+        {
+          "name": "string_split",
+          "language": "javascript",
+          "params": {
+            "var_name": "assembledText",
+            "chunk_size": 12,
+            "chunk_count": 12
+          }
+        },
+        {
+          "name": "gzip_base64",
+          "language": "javascript",
+          "params": {
+            "var_name": "gzipPayload"
+          }
+        }
+      ],
+      "original_payload_id": "js_payload_07",
+      "planted_indicators": [
+        "http://example.com/status?mode=dryrun",
+        "example.com",
+        "dryrun"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_031",
+      "file_path": "malicious_like/mal_031_medium_ps.ps1",
+      "sha256": "96f2cd042b655d34ce95a018e97e0916ffdefe66c6f1f0d57b8600268f0180f0",
+      "language": "powershell",
+      "label": "malicious_like",
+      "difficulty": "medium",
+      "layer_chain": [
+        {
+          "name": "xor_hex",
+          "language": "powershell",
+          "params": {
+            "var_name": "xorHexPayload",
+            "key": 201
+          }
+        },
+        {
+          "name": "url",
+          "language": "powershell",
+          "params": {
+            "var_name": "urlEncoded"
+          }
+        },
+        {
+          "name": "base64",
+          "language": "powershell",
+          "params": {
+            "var_name": "encodedPayload"
+          }
+        }
+      ],
+      "original_payload_id": "ps_payload_11",
+      "planted_indicators": [
+        "192.0.2.44",
+        "https://example.org/backup",
+        "example.org"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_032",
+      "file_path": "malicious_like/mal_032_medium_js.js",
+      "sha256": "d70f03f5857d1daf911dbd0832a3cf62130b3016c64c62375fe3ff0250f5e3e1",
+      "language": "javascript",
+      "label": "malicious_like",
+      "difficulty": "medium",
+      "layer_chain": [
+        {
+          "name": "xor_hex",
+          "language": "javascript",
+          "params": {
+            "var_name": "xorHexPayload",
+            "key": 104
+          }
+        },
+        {
+          "name": "url",
+          "language": "javascript",
+          "params": {
+            "var_name": "urlEncoded"
+          }
+        }
+      ],
+      "original_payload_id": "js_payload_11",
+      "planted_indicators": [
+        "198.51.100.88",
+        "eu-demo"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_033",
+      "file_path": "malicious_like/mal_033_medium_js_xlang.js",
+      "sha256": "84b7a986908a81c2cde73c6572e6ee41060ce0011a30efdd8e709fb2521b24da",
+      "language": "javascript",
+      "label": "malicious_like",
+      "difficulty": "medium",
+      "layer_chain": [
+        {
+          "name": "char_code",
+          "language": "powershell",
+          "params": {
+            "var_name": "rebuiltText"
+          }
+        },
+        {
+          "name": "string_reverse",
+          "language": "javascript",
+          "params": {
+            "var_name": "reversedPayload"
+          }
+        }
+      ],
+      "original_payload_id": "ps_payload_03",
+      "planted_indicators": [
+        "192.0.2.11",
+        "198.51.100.22"
+      ],
+      "cross_language": true,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_034",
+      "file_path": "malicious_like/mal_034_medium_ps.ps1",
+      "sha256": "33699836960fd25783b45a84f3ddbadc3d719be9798274026f4a19d10b0be9a7",
+      "language": "powershell",
+      "label": "malicious_like",
+      "difficulty": "medium",
+      "layer_chain": [
+        {
+          "name": "base64",
+          "language": "powershell",
+          "params": {
+            "var_name": "encodedPayload"
+          }
+        },
+        {
+          "name": "url",
+          "language": "powershell",
+          "params": {
+            "var_name": "urlEncoded"
+          }
+        },
+        {
+          "name": "deflate_base64",
+          "language": "powershell",
+          "params": {
+            "var_name": "deflatePayload"
+          }
+        }
+      ],
+      "original_payload_id": "ps_payload_09",
+      "planted_indicators": [
+        "198.51.100.5"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_035",
+      "file_path": "malicious_like/mal_035_medium_js.js",
+      "sha256": "2eb539cd89ced9c75b62361ee1ac954ac2460dec104a1ab2ecde7cd65b1834ce",
+      "language": "javascript",
+      "label": "malicious_like",
+      "difficulty": "medium",
+      "layer_chain": [
+        {
+          "name": "url",
+          "language": "javascript",
+          "params": {
+            "var_name": "urlEncoded"
+          }
+        },
+        {
+          "name": "hex",
+          "language": "javascript",
+          "params": {
+            "var_name": "hexBuffer"
+          }
+        }
+      ],
+      "original_payload_id": "js_payload_03",
+      "planted_indicators": [
+        "192.0.2.10",
+        "192.0.2.20",
+        "192.0.2.30",
+        "Telemetry"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_036",
+      "file_path": "malicious_like/mal_036_medium_js_xlang.js",
+      "sha256": "81c7c67bc0fe80d28cdcaad3b1a03a6252570d037453b1e5689fc6d98f732ed8",
+      "language": "javascript",
+      "label": "malicious_like",
+      "difficulty": "medium",
+      "layer_chain": [
+        {
+          "name": "base64",
+          "language": "powershell",
+          "params": {
+            "var_name": "encodedPayload"
+          }
+        },
+        {
+          "name": "gzip_base64",
+          "language": "javascript",
+          "params": {
+            "var_name": "gzipPayload"
+          }
+        },
+        {
+          "name": "char_code",
+          "language": "javascript",
+          "params": {
+            "var_name": "rebuiltText"
+          }
+        }
+      ],
+      "original_payload_id": "ps_payload_06",
+      "planted_indicators": [
+        "198.51.100.77"
+      ],
+      "cross_language": true,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_037",
+      "file_path": "malicious_like/mal_037_medium_js.js",
+      "sha256": "79175e268605af2f7a1cd8fa7971a3a1330e0b8d94737902b82bd7eba22767fc",
+      "language": "javascript",
+      "label": "malicious_like",
+      "difficulty": "medium",
+      "layer_chain": [
+        {
+          "name": "base64",
+          "language": "javascript",
+          "params": {
+            "var_name": "encodedPayload"
+          }
+        },
+        {
+          "name": "gzip_base64",
+          "language": "javascript",
+          "params": {
+            "var_name": "gzipPayload"
+          }
+        },
+        {
+          "name": "deflate_base64",
+          "language": "javascript",
+          "params": {
+            "var_name": "deflatePayload"
+          }
+        }
+      ],
+      "original_payload_id": "js_payload_05",
+      "planted_indicators": [
+        "Release Demo Build"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_038",
+      "file_path": "malicious_like/mal_038_medium_ps_xlang.ps1",
+      "sha256": "bde3cd2d167f8adadc1ed259e3ee7bd754de36ee29ebdbbae42d8002202b8c59",
+      "language": "powershell",
+      "label": "malicious_like",
+      "difficulty": "medium",
+      "layer_chain": [
+        {
+          "name": "base64",
+          "language": "javascript",
+          "params": {
+            "var_name": "encodedPayload"
+          }
+        },
+        {
+          "name": "url",
+          "language": "powershell",
+          "params": {
+            "var_name": "urlEncoded"
+          }
+        }
+      ],
+      "original_payload_id": "js_payload_10",
+      "planted_indicators": [
+        "https://example.org/releases/v1.txt",
+        "example.org"
+      ],
+      "cross_language": true,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_039",
+      "file_path": "malicious_like/mal_039_medium_js.js",
+      "sha256": "6bcac90ba82dc9e21c7c969abbdb02cf12c5abe9e0963bba177457bc7d961cd4",
+      "language": "javascript",
+      "label": "malicious_like",
+      "difficulty": "medium",
+      "layer_chain": [
+        {
+          "name": "gzip_base64",
+          "language": "javascript",
+          "params": {
+            "var_name": "gzipPayload"
+          }
+        },
+        {
+          "name": "string_reverse",
+          "language": "javascript",
+          "params": {
+            "var_name": "reversedPayload"
+          }
+        }
+      ],
+      "original_payload_id": "js_payload_02",
+      "planted_indicators": [
+        "example.org",
+        "health"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_040",
+      "file_path": "malicious_like/mal_040_medium_ps_xlang.ps1",
+      "sha256": "f77ac17d7604332668d2ff7aae19c30d3601f6fef6fe2a4167509fa659bb63ea",
+      "language": "powershell",
+      "label": "malicious_like",
+      "difficulty": "medium",
+      "layer_chain": [
+        {
+          "name": "char_code",
+          "language": "javascript",
+          "params": {
+            "var_name": "rebuiltText"
+          }
+        },
+        {
+          "name": "xor_hex",
+          "language": "powershell",
+          "params": {
+            "var_name": "xorHexPayload",
+            "key": 59
+          }
+        }
+      ],
+      "original_payload_id": "js_payload_09",
+      "planted_indicators": [
+        "example.com",
+        "Checksum"
+      ],
+      "cross_language": true,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_041",
+      "file_path": "malicious_like/mal_041_medium_ps.ps1",
+      "sha256": "45f320d3b346e823c21acb5727f1a50abd7d57136034c9be7cd8bee13d7e4c58",
+      "language": "powershell",
+      "label": "malicious_like",
+      "difficulty": "medium",
+      "layer_chain": [
+        {
+          "name": "xor_hex",
+          "language": "powershell",
+          "params": {
+            "var_name": "xorHexPayload",
+            "key": 210
+          }
+        },
+        {
+          "name": "string_split",
+          "language": "powershell",
+          "params": {
+            "var_name": "assembledText",
+            "chunk_size": 9,
+            "chunk_count": 59
+          }
+        },
+        {
+          "name": "hex",
+          "language": "powershell",
+          "params": {
+            "var_name": "hexBuffer"
+          }
+        }
+      ],
+      "original_payload_id": "ps_payload_09",
+      "planted_indicators": [
+        "198.51.100.5"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_042",
+      "file_path": "malicious_like/mal_042_medium_ps.ps1",
+      "sha256": "bca1eac6f1834b5a15f9284f7d79058025ba530fef078cd1051f6a63754db9a3",
+      "language": "powershell",
+      "label": "malicious_like",
+      "difficulty": "medium",
+      "layer_chain": [
+        {
+          "name": "string_split",
+          "language": "powershell",
+          "params": {
+            "var_name": "assembledText",
+            "chunk_size": 13,
+            "chunk_count": 8
+          }
+        },
+        {
+          "name": "char_code",
+          "language": "powershell",
+          "params": {
+            "var_name": "rebuiltText"
+          }
+        },
+        {
+          "name": "string_reverse",
+          "language": "powershell",
+          "params": {
+            "var_name": "reversedPayload"
+          }
+        }
+      ],
+      "original_payload_id": "ps_payload_09",
+      "planted_indicators": [
+        "198.51.100.5"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_043",
+      "file_path": "malicious_like/mal_043_medium_ps.ps1",
+      "sha256": "084312cb0c9acf7752126b8ca22cd84790064bf2d64290a32b80d91fcc7e9aa4",
+      "language": "powershell",
+      "label": "malicious_like",
+      "difficulty": "medium",
+      "layer_chain": [
+        {
+          "name": "hex",
+          "language": "powershell",
+          "params": {
+            "var_name": "hexBuffer"
+          }
+        },
+        {
+          "name": "ps_encoded_command",
+          "language": "powershell",
+          "params": {
+            "var_name": "psCommandLine"
+          }
+        }
+      ],
+      "original_payload_id": "ps_payload_02",
+      "planted_indicators": [
+        "example.org",
+        "192.0.2.14"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_044",
+      "file_path": "malicious_like/mal_044_medium_js.js",
+      "sha256": "dc03333ea615bff2e69a3ffe991caf271356646a606684a4e1f1816d545a0b51",
+      "language": "javascript",
+      "label": "malicious_like",
+      "difficulty": "medium",
+      "layer_chain": [
+        {
+          "name": "base64",
+          "language": "javascript",
+          "params": {
+            "var_name": "encodedPayload"
+          }
+        },
+        {
+          "name": "hex",
+          "language": "javascript",
+          "params": {
+            "var_name": "hexBuffer"
+          }
+        },
+        {
+          "name": "url",
+          "language": "javascript",
+          "params": {
+            "var_name": "urlEncoded"
+          }
+        }
+      ],
+      "original_payload_id": "js_payload_04",
+      "planted_indicators": [
+        "https://example.com/static/manifest.json",
+        "example.com",
+        "198.51.100.42"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_045",
+      "file_path": "malicious_like/mal_045_medium_ps.ps1",
+      "sha256": "03c95ffce81eec204c3baf4d9c113f839fac5b5f51d4043f187ed02f8da96a1b",
+      "language": "powershell",
+      "label": "malicious_like",
+      "difficulty": "medium",
+      "layer_chain": [
+        {
+          "name": "gzip_base64",
+          "language": "powershell",
+          "params": {
+            "var_name": "gzipPayload"
+          }
+        },
+        {
+          "name": "base64",
+          "language": "powershell",
+          "params": {
+            "var_name": "encodedPayload"
+          }
+        }
+      ],
+      "original_payload_id": "ps_payload_04",
+      "planted_indicators": [
+        "https://example.org/status/check",
+        "example.org"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_046",
+      "file_path": "malicious_like/mal_046_hard_ps.ps1",
+      "sha256": "33b6a902c3406e103bca4f2c36a66f909ab6d015fc65071f1bfb151431ac611a",
+      "language": "powershell",
+      "label": "malicious_like",
+      "difficulty": "hard",
+      "layer_chain": [
+        {
+          "name": "ps_encoded_command",
+          "language": "powershell",
+          "params": {
+            "var_name": "cmd_78be"
+          }
+        },
+        {
+          "name": "string_reverse",
+          "language": "powershell",
+          "params": {
+            "var_name": "rev_9376"
+          }
+        },
+        {
+          "name": "deflate_base64",
+          "language": "powershell",
+          "params": {
+            "var_name": "df_d0aa"
+          }
+        },
+        {
+          "name": "junk_code",
+          "language": "powershell",
+          "params": {
+            "prefix_len": 88,
+            "suffix_len": 36
+          }
+        }
+      ],
+      "original_payload_id": "ps_payload_11",
+      "planted_indicators": [
+        "192.0.2.44",
+        "https://example.org/backup",
+        "example.org"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_047",
+      "file_path": "malicious_like/mal_047_hard_ps_xlang.ps1",
+      "sha256": "cabe24ca965f070aa7688aaa24ecfc1448acd42c8c14a434978005067eacf308",
+      "language": "powershell",
+      "label": "malicious_like",
+      "difficulty": "hard",
+      "layer_chain": [
+        {
+          "name": "char_code",
+          "language": "javascript",
+          "params": {
+            "var_name": "_0x2736"
+          }
+        },
+        {
+          "name": "base64",
+          "language": "powershell",
+          "params": {
+            "var_name": "b64_06f4"
+          }
+        },
+        {
+          "name": "junk_code",
+          "language": "powershell",
+          "params": {
+            "prefix_len": 88,
+            "suffix_len": 36
+          }
+        },
+        {
+          "name": "xor_hex",
+          "language": "powershell",
+          "params": {
+            "var_name": "xr_2f12",
+            "key": 152
+          }
+        }
+      ],
+      "original_payload_id": "js_payload_04",
+      "planted_indicators": [
+        "https://example.com/static/manifest.json",
+        "example.com",
+        "198.51.100.42"
+      ],
+      "cross_language": true,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_048",
+      "file_path": "malicious_like/mal_048_hard_js.js",
+      "sha256": "b94fe704174b35be88a04717aa777dbc2b235474fb4ac851095970d3b48851ce",
+      "language": "javascript",
+      "label": "malicious_like",
+      "difficulty": "hard",
+      "layer_chain": [
+        {
+          "name": "string_split",
+          "language": "javascript",
+          "params": {
+            "var_name": "_0x7ee0",
+            "chunk_size": 10,
+            "chunk_count": 15
+          }
+        },
+        {
+          "name": "deflate_base64",
+          "language": "javascript",
+          "params": {
+            "var_name": "_0x9918"
+          }
+        },
+        {
+          "name": "gzip_base64",
+          "language": "javascript",
+          "params": {
+            "var_name": "_0x3478"
+          }
+        },
+        {
+          "name": "char_code",
+          "language": "javascript",
+          "params": {
+            "var_name": "_0xa8e1"
+          }
+        },
+        {
+          "name": "junk_code",
+          "language": "javascript",
+          "params": {
+            "prefix_len": 96,
+            "suffix_len": 33
+          }
+        }
+      ],
+      "original_payload_id": "js_payload_11",
+      "planted_indicators": [
+        "198.51.100.88",
+        "eu-demo"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_049",
+      "file_path": "malicious_like/mal_049_hard_js_xlang.js",
+      "sha256": "92b4b53c434508f7d079c5a500fd6f6a669b6bc1fb416b7acb81292e188c8371",
+      "language": "javascript",
+      "label": "malicious_like",
+      "difficulty": "hard",
+      "layer_chain": [
+        {
+          "name": "ps_encoded_command",
+          "language": "powershell",
+          "params": {
+            "var_name": "cmd_d052"
+          }
+        },
+        {
+          "name": "xor_hex",
+          "language": "javascript",
+          "params": {
+            "var_name": "_0x27b8",
+            "key": 84
+          }
+        },
+        {
+          "name": "deflate_base64",
+          "language": "javascript",
+          "params": {
+            "var_name": "_0x05ef"
+          }
+        },
+        {
+          "name": "base64",
+          "language": "javascript",
+          "params": {
+            "var_name": "_0x58df"
+          }
+        },
+        {
+          "name": "junk_code",
+          "language": "javascript",
+          "params": {
+            "prefix_len": 96,
+            "suffix_len": 33
+          }
+        }
+      ],
+      "original_payload_id": "ps_payload_07",
+      "planted_indicators": [
+        "http://example.com/changelog",
+        "example.com"
+      ],
+      "cross_language": true,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_050",
+      "file_path": "malicious_like/mal_050_hard_ps.ps1",
+      "sha256": "776cf883af89d7578e1267448db22a3055270da0c1f97e110aeffd2913ae1f22",
+      "language": "powershell",
+      "label": "malicious_like",
+      "difficulty": "hard",
+      "layer_chain": [
+        {
+          "name": "xor_hex",
+          "language": "powershell",
+          "params": {
+            "var_name": "xr_035d",
+            "key": 74
+          }
+        },
+        {
+          "name": "gzip_base64",
+          "language": "powershell",
+          "params": {
+            "var_name": "gz_f2f4"
+          }
+        },
+        {
+          "name": "string_reverse",
+          "language": "powershell",
+          "params": {
+            "var_name": "rev_9869"
+          }
+        },
+        {
+          "name": "junk_code",
+          "language": "powershell",
+          "params": {
+            "prefix_len": 88,
+            "suffix_len": 36
+          }
+        }
+      ],
+      "original_payload_id": "ps_payload_04",
+      "planted_indicators": [
+        "https://example.org/status/check",
+        "example.org"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_051",
+      "file_path": "malicious_like/mal_051_hard_ps.ps1",
+      "sha256": "5c44b691adb40322e7058618aef2544f356a56b2bf02999475c1cce5ba0766a7",
+      "language": "powershell",
+      "label": "malicious_like",
+      "difficulty": "hard",
+      "layer_chain": [
+        {
+          "name": "url",
+          "language": "powershell",
+          "params": {
+            "var_name": "url_26fa"
+          }
+        },
+        {
+          "name": "xor_hex",
+          "language": "powershell",
+          "params": {
+            "var_name": "xr_43c9",
+            "key": 17
+          }
+        },
+        {
+          "name": "junk_code",
+          "language": "powershell",
+          "params": {
+            "prefix_len": 88,
+            "suffix_len": 36
+          }
+        },
+        {
+          "name": "char_code",
+          "language": "powershell",
+          "params": {
+            "var_name": "chr_037d"
+          }
+        }
+      ],
+      "original_payload_id": "ps_payload_09",
+      "planted_indicators": [
+        "198.51.100.5"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_052",
+      "file_path": "malicious_like/mal_052_hard_js.js",
+      "sha256": "60cdc7783f433b92271693e760c33262c0e2834150ca032096596dbdc4f52cdd",
+      "language": "javascript",
+      "label": "malicious_like",
+      "difficulty": "hard",
+      "layer_chain": [
+        {
+          "name": "xor_hex",
+          "language": "javascript",
+          "params": {
+            "var_name": "_0x62be",
+            "key": 143
+          }
+        },
+        {
+          "name": "hex",
+          "language": "javascript",
+          "params": {
+            "var_name": "_0xe127"
+          }
+        },
+        {
+          "name": "junk_code",
+          "language": "javascript",
+          "params": {
+            "prefix_len": 96,
+            "suffix_len": 33
+          }
+        },
+        {
+          "name": "string_split",
+          "language": "javascript",
+          "params": {
+            "var_name": "_0xcd4c",
+            "chunk_size": 10,
+            "chunk_count": 129
+          }
+        }
+      ],
+      "original_payload_id": "js_payload_07",
+      "planted_indicators": [
+        "http://example.com/status?mode=dryrun",
+        "example.com",
+        "dryrun"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_053",
+      "file_path": "malicious_like/mal_053_hard_js_xlang.js",
+      "sha256": "1f40aa51551e714b940ae4c30416f30fdcee8305222af4449268622318d7cf31",
+      "language": "javascript",
+      "label": "malicious_like",
+      "difficulty": "hard",
+      "layer_chain": [
+        {
+          "name": "ps_encoded_command",
+          "language": "powershell",
+          "params": {
+            "var_name": "cmd_35e1"
+          }
+        },
+        {
+          "name": "hex",
+          "language": "javascript",
+          "params": {
+            "var_name": "_0x2623"
+          }
+        },
+        {
+          "name": "deflate_base64",
+          "language": "javascript",
+          "params": {
+            "var_name": "_0xd6cf"
+          }
+        },
+        {
+          "name": "xor_hex",
+          "language": "javascript",
+          "params": {
+            "var_name": "_0x46ed",
+            "key": 107
+          }
+        },
+        {
+          "name": "junk_code",
+          "language": "javascript",
+          "params": {
+            "prefix_len": 96,
+            "suffix_len": 33
+          }
+        }
+      ],
+      "original_payload_id": "ps_payload_05",
+      "planted_indicators": [
+        "example.com",
+        "port:443"
+      ],
+      "cross_language": true,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_054",
+      "file_path": "malicious_like/mal_054_hard_ps_xlang.ps1",
+      "sha256": "27d778558938e78b526bf478e157e27575acbd2cc417476e8766178b88c08002",
+      "language": "powershell",
+      "label": "malicious_like",
+      "difficulty": "hard",
+      "layer_chain": [
+        {
+          "name": "char_code",
+          "language": "javascript",
+          "params": {
+            "var_name": "_0x0635"
+          }
+        },
+        {
+          "name": "string_reverse",
+          "language": "powershell",
+          "params": {
+            "var_name": "rev_c6cd"
+          }
+        },
+        {
+          "name": "junk_code",
+          "language": "powershell",
+          "params": {
+            "prefix_len": 88,
+            "suffix_len": 36
+          }
+        },
+        {
+          "name": "gzip_base64",
+          "language": "powershell",
+          "params": {
+            "var_name": "gz_9371"
+          }
+        }
+      ],
+      "original_payload_id": "js_payload_03",
+      "planted_indicators": [
+        "192.0.2.10",
+        "192.0.2.20",
+        "192.0.2.30",
+        "Telemetry"
+      ],
+      "cross_language": true,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_055",
+      "file_path": "malicious_like/mal_055_hard_js_xlang.js",
+      "sha256": "d23c725359d3f74f9c9f1f6b75b9822c5dee5b61636ea55878352338a022b230",
+      "language": "javascript",
+      "label": "malicious_like",
+      "difficulty": "hard",
+      "layer_chain": [
+        {
+          "name": "ps_encoded_command",
+          "language": "powershell",
+          "params": {
+            "var_name": "cmd_e9e6"
+          }
+        },
+        {
+          "name": "deflate_base64",
+          "language": "javascript",
+          "params": {
+            "var_name": "_0xf39d"
+          }
+        },
+        {
+          "name": "xor_hex",
+          "language": "javascript",
+          "params": {
+            "var_name": "_0x1fc5",
+            "key": 223
+          }
+        },
+        {
+          "name": "junk_code",
+          "language": "javascript",
+          "params": {
+            "prefix_len": 96,
+            "suffix_len": 33
+          }
+        }
+      ],
+      "original_payload_id": "ps_payload_01",
+      "planted_indicators": [
+        "http://example.com/update",
+        "example.com",
+        "update"
+      ],
+      "cross_language": true,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_056",
+      "file_path": "malicious_like/mal_056_hard_js.js",
+      "sha256": "ddce4dc7e1b66bdb4f7fb3758fb8508140008724dd8fd7dd36496c73bd2ed084",
+      "language": "javascript",
+      "label": "malicious_like",
+      "difficulty": "hard",
+      "layer_chain": [
+        {
+          "name": "xor_hex",
+          "language": "javascript",
+          "params": {
+            "var_name": "_0xe379",
+            "key": 88
+          }
+        },
+        {
+          "name": "hex",
+          "language": "javascript",
+          "params": {
+            "var_name": "_0xb40f"
+          }
+        },
+        {
+          "name": "string_split",
+          "language": "javascript",
+          "params": {
+            "var_name": "_0xa7c1",
+            "chunk_size": 13,
+            "chunk_count": 91
+          }
+        },
+        {
+          "name": "junk_code",
+          "language": "javascript",
+          "params": {
+            "prefix_len": 96,
+            "suffix_len": 33
+          }
+        },
+        {
+          "name": "char_code",
+          "language": "javascript",
+          "params": {
+            "var_name": "_0x5743"
+          }
+        }
+      ],
+      "original_payload_id": "js_payload_02",
+      "planted_indicators": [
+        "example.org",
+        "health"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_057",
+      "file_path": "malicious_like/mal_057_hard_ps_xlang.ps1",
+      "sha256": "345f1dba5ad83f2bb4ef31841b182a55f8d39c66caa39ae006c9253376548e44",
+      "language": "powershell",
+      "label": "malicious_like",
+      "difficulty": "hard",
+      "layer_chain": [
+        {
+          "name": "base64",
+          "language": "javascript",
+          "params": {
+            "var_name": "_0x237b"
+          }
+        },
+        {
+          "name": "gzip_base64",
+          "language": "powershell",
+          "params": {
+            "var_name": "gz_84f8"
+          }
+        },
+        {
+          "name": "string_reverse",
+          "language": "powershell",
+          "params": {
+            "var_name": "rev_d977"
+          }
+        },
+        {
+          "name": "junk_code",
+          "language": "powershell",
+          "params": {
+            "prefix_len": 88,
+            "suffix_len": 36
+          }
+        }
+      ],
+      "original_payload_id": "js_payload_12",
+      "planted_indicators": [
+        "http://example.com/ping",
+        "example.com",
+        "DeScrypt"
+      ],
+      "cross_language": true,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_058",
+      "file_path": "malicious_like/mal_058_hard_ps.ps1",
+      "sha256": "98fc379be53e296989e3f1f3970b77f5f61129876ce4af043157ecd34eb6e862",
+      "language": "powershell",
+      "label": "malicious_like",
+      "difficulty": "hard",
+      "layer_chain": [
+        {
+          "name": "string_reverse",
+          "language": "powershell",
+          "params": {
+            "var_name": "rev_e496"
+          }
+        },
+        {
+          "name": "url",
+          "language": "powershell",
+          "params": {
+            "var_name": "url_ca41"
+          }
+        },
+        {
+          "name": "char_code",
+          "language": "powershell",
+          "params": {
+            "var_name": "chr_b704"
+          }
+        },
+        {
+          "name": "junk_code",
+          "language": "powershell",
+          "params": {
+            "prefix_len": 88,
+            "suffix_len": 36
+          }
+        }
+      ],
+      "original_payload_id": "ps_payload_08",
+      "planted_indicators": [
+        "example.org",
+        "192.0.2.99"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_059",
+      "file_path": "malicious_like/mal_059_hard_ps.ps1",
+      "sha256": "d1ecb6ad4f6d4c30d5ba7db6cb08c73f9fb4f1ffdf96210ea980231209364d3c",
+      "language": "powershell",
+      "label": "malicious_like",
+      "difficulty": "hard",
+      "layer_chain": [
+        {
+          "name": "gzip_base64",
+          "language": "powershell",
+          "params": {
+            "var_name": "gz_c9de"
+          }
+        },
+        {
+          "name": "url",
+          "language": "powershell",
+          "params": {
+            "var_name": "url_4879"
+          }
+        },
+        {
+          "name": "xor_hex",
+          "language": "powershell",
+          "params": {
+            "var_name": "xr_fd9f",
+            "key": 75
+          }
+        },
+        {
+          "name": "string_split",
+          "language": "powershell",
+          "params": {
+            "var_name": "seg_f6df",
+            "chunk_size": 8,
+            "chunk_count": 170
+          }
+        },
+        {
+          "name": "junk_code",
+          "language": "powershell",
+          "params": {
+            "prefix_len": 88,
+            "suffix_len": 36
+          }
+        }
+      ],
+      "original_payload_id": "ps_payload_03",
+      "planted_indicators": [
+        "192.0.2.11",
+        "198.51.100.22"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "mal_060",
+      "file_path": "malicious_like/mal_060_hard_js.js",
+      "sha256": "33ccbd49bbee108aa23905419a286209e8a36000188e9fe1add91bd1c91d1971",
+      "language": "javascript",
+      "label": "malicious_like",
+      "difficulty": "hard",
+      "layer_chain": [
+        {
+          "name": "xor_hex",
+          "language": "javascript",
+          "params": {
+            "var_name": "_0x8fa8",
+            "key": 238
+          }
+        },
+        {
+          "name": "base64",
+          "language": "javascript",
+          "params": {
+            "var_name": "_0xe7b1"
+          }
+        },
+        {
+          "name": "char_code",
+          "language": "javascript",
+          "params": {
+            "var_name": "_0xe71d"
+          }
+        },
+        {
+          "name": "junk_code",
+          "language": "javascript",
+          "params": {
+            "prefix_len": 96,
+            "suffix_len": 33
+          }
+        }
+      ],
+      "original_payload_id": "js_payload_07",
+      "planted_indicators": [
+        "http://example.com/status?mode=dryrun",
+        "example.com",
+        "dryrun"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "ben_001",
+      "file_path": "benign/ben_001_js.js",
+      "sha256": "08a4919083c863a042028031a493b02d5f7f659dc8fd490645ffac6f264ae389",
+      "language": "javascript",
+      "label": "benign",
+      "difficulty": "none",
+      "layer_chain": [],
+      "original_payload_id": "benign_js_01",
+      "planted_indicators": [],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "ben_002",
+      "file_path": "benign/ben_002_js.js",
+      "sha256": "49db7f71167b8d02501b12cef12e11e81e55f58722f0f45b112cd0015568f06d",
+      "language": "javascript",
+      "label": "benign",
+      "difficulty": "none",
+      "layer_chain": [],
+      "original_payload_id": "benign_js_02",
+      "planted_indicators": [],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "ben_003",
+      "file_path": "benign/ben_003_js.js",
+      "sha256": "a5fecf1f67ad053e979e83a709c069da58b1d37a2871f891fab46c923b4dff43",
+      "language": "javascript",
+      "label": "benign",
+      "difficulty": "none",
+      "layer_chain": [],
+      "original_payload_id": "benign_js_03",
+      "planted_indicators": [
+        "https://example.com/docs",
+        "example.com"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "ben_004",
+      "file_path": "benign/ben_004_js.js",
+      "sha256": "1ef94e72865248745346e08839a9745f0189f17e8b624c2dd1a166f9970332f5",
+      "language": "javascript",
+      "label": "benign",
+      "difficulty": "none",
+      "layer_chain": [],
+      "original_payload_id": "benign_js_04",
+      "planted_indicators": [],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "ben_005",
+      "file_path": "benign/ben_005_js.js",
+      "sha256": "ef24748911481c940de945f3e9a5f469a0d7c6a86df316e2b84c55f9196d8099",
+      "language": "javascript",
+      "label": "benign",
+      "difficulty": "none",
+      "layer_chain": [],
+      "original_payload_id": "benign_js_05",
+      "planted_indicators": [],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "ben_006",
+      "file_path": "benign/ben_006_js.js",
+      "sha256": "39a22e12ecf1418185bddbe09d34f93ce74e149b7234068c10e91d009bbe223c",
+      "language": "javascript",
+      "label": "benign",
+      "difficulty": "none",
+      "layer_chain": [],
+      "original_payload_id": "benign_js_06",
+      "planted_indicators": [
+        "example.org"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "ben_007",
+      "file_path": "benign/ben_007_ps.ps1",
+      "sha256": "70500be6151f61ee4e21a2b66ec8120d2c1690876122bbd31fde676788924d17",
+      "language": "powershell",
+      "label": "benign",
+      "difficulty": "none",
+      "layer_chain": [],
+      "original_payload_id": "benign_ps_01",
+      "planted_indicators": [],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "ben_008",
+      "file_path": "benign/ben_008_ps.ps1",
+      "sha256": "d2edd9a80bdb771f9a35aca443ecb840ebec1d31404a8f112013bd354f702edd",
+      "language": "powershell",
+      "label": "benign",
+      "difficulty": "none",
+      "layer_chain": [],
+      "original_payload_id": "benign_ps_02",
+      "planted_indicators": [],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "ben_009",
+      "file_path": "benign/ben_009_ps.ps1",
+      "sha256": "c392092d73b5821f7317665df7fd8fb957e2b10f77d489354dd105f08d4546a6",
+      "language": "powershell",
+      "label": "benign",
+      "difficulty": "none",
+      "layer_chain": [],
+      "original_payload_id": "benign_ps_03",
+      "planted_indicators": [
+        "https://example.org/guide",
+        "example.org"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "ben_010",
+      "file_path": "benign/ben_010_ps.ps1",
+      "sha256": "bb35b4e920a202c600bd7556c6795b912af4252d014c4ccc01372e0445a4b452",
+      "language": "powershell",
+      "label": "benign",
+      "difficulty": "none",
+      "layer_chain": [],
+      "original_payload_id": "benign_ps_04",
+      "planted_indicators": [],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "ben_011",
+      "file_path": "benign/ben_011_ps.ps1",
+      "sha256": "bb78f46f1ab966c1294b11ac10d48aebad2d0c432fbe3ecdeda9a068fc8a729b",
+      "language": "powershell",
+      "label": "benign",
+      "difficulty": "none",
+      "layer_chain": [],
+      "original_payload_id": "benign_ps_05",
+      "planted_indicators": [],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "ben_012",
+      "file_path": "benign/ben_012_ps.ps1",
+      "sha256": "5b7ed13df6622f73d3aa02731bdbced0462b6d35f5be0f73f33935f9bdb60b0a",
+      "language": "powershell",
+      "label": "benign",
+      "difficulty": "none",
+      "layer_chain": [],
+      "original_payload_id": "benign_ps_06",
+      "planted_indicators": [
+        "192.0.2.1"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "dec_001",
+      "file_path": "benign/dec_001_decoy_js.js",
+      "sha256": "e80bff03833e5472bd85908ef718afe0225cd00dd77c00f5588ea01bc2160ed9",
+      "language": "javascript",
+      "label": "benign_decoy",
+      "difficulty": "none",
+      "layer_chain": [],
+      "original_payload_id": "decoy_js_01",
+      "planted_indicators": [
+        "example.com"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "dec_002",
+      "file_path": "benign/dec_002_decoy_js.js",
+      "sha256": "dc13b43611b8415b36d0da2dcc1d2eff820d20bd42201c83b47bb0855e563618",
+      "language": "javascript",
+      "label": "benign_decoy",
+      "difficulty": "none",
+      "layer_chain": [],
+      "original_payload_id": "decoy_js_02",
+      "planted_indicators": [],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "dec_003",
+      "file_path": "benign/dec_003_decoy_js.js",
+      "sha256": "c62a864c24559fb8282a09384433c86d9395c89af7f709f1ac116068ce3fee80",
+      "language": "javascript",
+      "label": "benign_decoy",
+      "difficulty": "none",
+      "layer_chain": [],
+      "original_payload_id": "decoy_js_03",
+      "planted_indicators": [
+        "example.com"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "dec_004",
+      "file_path": "benign/dec_004_decoy_js.js",
+      "sha256": "0a6eb52a5a9389b91237bc9b902394b8d8dd152f55583f99cb65130344d76b4d",
+      "language": "javascript",
+      "label": "benign_decoy",
+      "difficulty": "none",
+      "layer_chain": [],
+      "original_payload_id": "decoy_js_04",
+      "planted_indicators": [],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "dec_005",
+      "file_path": "benign/dec_005_decoy_ps.ps1",
+      "sha256": "e56816c93ce6b98220a1e7b1f3a47d2c59c8839bb149e9c22b53e3e004547028",
+      "language": "powershell",
+      "label": "benign_decoy",
+      "difficulty": "none",
+      "layer_chain": [],
+      "original_payload_id": "decoy_ps_01",
+      "planted_indicators": [
+        "example.org",
+        "192.0.2.2"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "dec_006",
+      "file_path": "benign/dec_006_decoy_ps.ps1",
+      "sha256": "6883af774efd2ea6d0ddbede76efc97907bb37fa53bdd678927f1deb5b1a0404",
+      "language": "powershell",
+      "label": "benign_decoy",
+      "difficulty": "none",
+      "layer_chain": [],
+      "original_payload_id": "decoy_ps_02",
+      "planted_indicators": [],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "dec_007",
+      "file_path": "benign/dec_007_decoy_ps.ps1",
+      "sha256": "e572dff5c1c66a8ea8297a5afe67fdfee0aa87b86efee3f496937118456aef8c",
+      "language": "powershell",
+      "label": "benign_decoy",
+      "difficulty": "none",
+      "layer_chain": [],
+      "original_payload_id": "decoy_ps_03",
+      "planted_indicators": [
+        "example.com"
+      ],
+      "cross_language": false,
+      "seed": 42
+    },
+    {
+      "sample_id": "dec_008",
+      "file_path": "benign/dec_008_decoy_ps.ps1",
+      "sha256": "f22eb3c68ba8f0780128db71f8679f4fc8b1be1e542cff90e11ee6be4acd1171",
+      "language": "powershell",
+      "label": "benign_decoy",
+      "difficulty": "none",
+      "layer_chain": [],
+      "original_payload_id": "decoy_ps_04",
+      "planted_indicators": [],
+      "cross_language": false,
+      "seed": 42
+    }
+  ]
+}

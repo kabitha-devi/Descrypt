@@ -1,0 +1,23 @@
+services:
+  descrypt-service:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: descrypt-quarantine-service
+    ports:
+      - "127.0.0.1:8765:8765"
+    volumes:
+      - descrypt_quarantine_data:/data
+    read_only: true
+    tmpfs:
+      - /tmp:noexec,nosuid,size=64m
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 1g
+    cpus: "1.0"
+    restart: unless-stopped
+
+volumes:
+  descrypt_quarantine_data:

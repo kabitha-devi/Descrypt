@@ -1,0 +1,206 @@
+{
+  "total_malicious_like": 60,
+  "failure_count": 8,
+  "failures": [
+    {
+      "sample_id": "mal_022",
+      "difficulty": "medium",
+      "language": "javascript",
+      "cross_language": false,
+      "expected_chain_inner_to_outer": [
+        "string_split",
+        "url",
+        "char_code"
+      ],
+      "expected_chain_outer_to_inner": [
+        "charcodes",
+        "url",
+        "string_split"
+      ],
+      "discovered_chain": [
+        "charcodes",
+        "url"
+      ],
+      "compare_category": "partial",
+      "stop_reason": "NO_IMPROVEMENT",
+      "success": false,
+      "final_readability": 95.5
+    },
+    {
+      "sample_id": "mal_044",
+      "difficulty": "medium",
+      "language": "javascript",
+      "cross_language": false,
+      "expected_chain_inner_to_outer": [
+        "base64",
+        "hex",
+        "url"
+      ],
+      "expected_chain_outer_to_inner": [
+        "url",
+        "hex",
+        "base64"
+      ],
+      "discovered_chain": [
+        "hex",
+        "base64"
+      ],
+      "compare_category": "partial",
+      "stop_reason": "TERMINAL_PAYLOAD",
+      "success": true,
+      "final_readability": 100.0
+    },
+    {
+      "sample_id": "mal_051",
+      "difficulty": "hard",
+      "language": "powershell",
+      "cross_language": false,
+      "expected_chain_inner_to_outer": [
+        "url",
+        "xor_hex",
+        "junk_code",
+        "char_code"
+      ],
+      "expected_chain_outer_to_inner": [
+        "charcodes",
+        "xor",
+        "url"
+      ],
+      "discovered_chain": [
+        "charcodes",
+        "xor"
+      ],
+      "compare_category": "partial",
+      "stop_reason": "NO_IMPROVEMENT",
+      "success": false,
+      "final_readability": 87.06
+    },
+    {
+      "sample_id": "mal_053",
+      "difficulty": "hard",
+      "language": "javascript",
+      "cross_language": true,
+      "expected_chain_inner_to_outer": [
+        "ps_encoded_command",
+        "hex",
+        "deflate_base64",
+        "xor_hex",
+        "junk_code"
+      ],
+      "expected_chain_outer_to_inner": [
+        "xor",
+        "deflate",
+        "hex",
+        "powershell_encoded"
+      ],
+      "discovered_chain": [],
+      "compare_category": "wrong",
+      "stop_reason": "NO_APPLICABLE_DECODER",
+      "success": false,
+      "final_readability": 74.69
+    },
+    {
+      "sample_id": "mal_056",
+      "difficulty": "hard",
+      "language": "javascript",
+      "cross_language": false,
+      "expected_chain_inner_to_outer": [
+        "xor_hex",
+        "hex",
+        "string_split",
+        "junk_code",
+        "char_code"
+      ],
+      "expected_chain_outer_to_inner": [
+        "charcodes",
+        "string_split",
+        "hex",
+        "xor"
+      ],
+      "discovered_chain": [
+        "charcodes",
+        "string_split"
+      ],
+      "compare_category": "partial",
+      "stop_reason": "NO_IMPROVEMENT",
+      "success": false,
+      "final_readability": 98.12
+    },
+    {
+      "sample_id": "mal_058",
+      "difficulty": "hard",
+      "language": "powershell",
+      "cross_language": false,
+      "expected_chain_inner_to_outer": [
+        "string_reverse",
+        "url",
+        "char_code",
+        "junk_code"
+      ],
+      "expected_chain_outer_to_inner": [
+        "charcodes",
+        "url",
+        "string_reverse"
+      ],
+      "discovered_chain": [
+        "charcodes",
+        "url"
+      ],
+      "compare_category": "partial",
+      "stop_reason": "NO_IMPROVEMENT",
+      "success": false,
+      "final_readability": 70.17
+    },
+    {
+      "sample_id": "mal_059",
+      "difficulty": "hard",
+      "language": "powershell",
+      "cross_language": false,
+      "expected_chain_inner_to_outer": [
+        "gzip_base64",
+        "url",
+        "xor_hex",
+        "string_split",
+        "junk_code"
+      ],
+      "expected_chain_outer_to_inner": [
+        "string_split",
+        "xor",
+        "url",
+        "gzip"
+      ],
+      "discovered_chain": [
+        "string_split"
+      ],
+      "compare_category": "partial",
+      "stop_reason": "TERMINAL_PAYLOAD",
+      "success": true,
+      "final_readability": 96.3
+    },
+    {
+      "sample_id": "mal_060",
+      "difficulty": "hard",
+      "language": "javascript",
+      "cross_language": false,
+      "expected_chain_inner_to_outer": [
+        "xor_hex",
+        "base64",
+        "char_code",
+        "junk_code"
+      ],
+      "expected_chain_outer_to_inner": [
+        "charcodes",
+        "base64",
+        "xor"
+      ],
+      "discovered_chain": [
+        "charcodes",
+        "base64"
+      ],
+      "compare_category": "partial",
+      "stop_reason": "NO_IMPROVEMENT",
+      "success": false,
+      "final_readability": 92.35
+    }
+  ]
+}

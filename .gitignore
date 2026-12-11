@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Generated dataset scripts (keep manifest tracked)
+dataset/malicious_like/
+dataset/benign/
+
+# Generated evaluation outputs (keep RESULTS.md and summary JSONs tracked)
+eval/*
+!eval/RESULTS.md
+!eval/results.json
+!eval/failure_taxonomy.json
+!eval/proposed_thresholds.json
+!eval/m4_failures.json
+!eval/m5_misclassified.json
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
